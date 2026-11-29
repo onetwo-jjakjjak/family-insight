@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-11-30</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 11월 30일 월요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 11월 30일 월요일이에요. 새로운 한 주, 12월 첫 주 날씨와 학교 안내, 독감 접종 대상을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (11/30)
+📰 데일리시큐에 따르면 다나와 운영사 커넥트웨이브가 25일 외부의 불법 접근을 확인해 차단했고, 사과문에서 이름·아이디·휴대전화·전화번호가 유…
+🏠 기상청 예보를 전한 세계일보에 따르면 12월 2~7일 아침 기온은 1~12도, 낮 기온은 9~18도로 평년보다
+🧸 지금 챙기면 좋아요.
+🩺 지금 챙기면 좋아요.
+📈 머니투데이에 따르면 이재명 대통령은 29일 출입기자단과의 북악산 산행에서 부동산이 고평가돼 있다며 충격을 줄일 대책이 필요하다고 말했어요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">가격비교 사이트 다나와에서 이름·휴대전화번호가 유출됐다고 알려졌어요</div></div><div class="body">데일리시큐에 따르면 다나와 운영사 커넥트웨이브가 25일 외부의 불법 접근을 확인해 차단했고, 사과문에서 이름·아이디·휴대전화·전화번호가 유출됐다고 밝혔어요. 비밀번호와 결제정보는 유출되지 않은 것으로 파악했다고 해요. 피해 회원 수는 공개되지 않았고 한 매체의 보도라서, 다나와 공지를 확인하고 사칭 문자의 링크는 누르지 마세요.</div><div class="ask">아이랑 이야기: 모르는 사람이 내 이름과 전화번호를 안다고 연락하면 어떻게 하면 좋을까?</div><a class="more" href="https://www.dailysecu.com/news/articleView.html?idxno=209832" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">12월 첫 주는 평년보다 포근하다고 해요</div></div><div class="body">기상청 예보를 전한 세계일보에 따르면 12월 2~7일 아침 기온은 1~12도, 낮 기온은 9~18도로 평년보다 높고, 4~5일은 전국이 대체로 흐려요. 2일 오후~3일 오전에는 중부지방에 비 가능성(30%)이 있다고 해요. 기사에 수원·화성·용인의 강수는 따로 나와 있지 않으니, 야외 일정 전에는 기상청 날씨누리에서 지역 예보를 확인해 주세요.</div><div class="ask">아이랑 이야기: 아침엔 쌀쌀하고 낮엔 따뜻한 날엔 옷을 어떻게 입으면 좋을까?</div><a class="more" href="https://www.segye.com/newsView/20261128504618" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">태장초 신입생 예비소집 안내가 가정통신문에 올라와 있어요</div></div><div class="body">지금 챙기면 좋아요. 태장초등학교 가정통신문 게시판에 &#x27;2027학년도 신입생 예비소집일 안내&#x27;가 11월 9일 올라왔어요. 날짜와 시간은 게시 목록에서 확인되지 않았으니 게시글 본문에서 꼭 확인해서 달력에 적어 두세요.</div><div class="ask">아이랑 이야기: 새 학교에 가는 날, 어떤 친구를 만나고 싶어?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5578&amp;bbsId=3469" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">태장초 2027학년도 방과후 프로그램 학부모 수요조사가 올라와 있어요</div></div><div class="body">지금 챙기면 좋아요. 태장초 가정통신문에 &#x27;2027학년도(1~5학년 대상) 방과후 프로그램 선정 학부모 수요조사&#x27;가 11월 3일 올라왔어요. 제출 기한은 게시 목록에서 확인되지 않았으니, 8세 딸이 해당되는지와 기한을 본문에서 먼저 확인해 보세요.</div><div class="ask">아이랑 이야기: 방과후에 배워 보고 싶은 게 있다면 뭐야?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5578&amp;bbsId=3469" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">독감 무료 접종, 어린이·임신부·65세 이상이 내년 4월 30일까지 받을 수 있어요</div></div><div class="body">지금 챙기면 좋아요. 질병관리청은 2026-2027절기 국가예방접종 무료 대상이 생후 6개월~14세 어린이, 임신부, 65세 이상이고 접종 기간은 내년 4월 30일까지라고 안내했어요. 질병관리청은 입원 환자 중 65세 이상이 65.4%라며 어르신과 어린이 같은 고위험군의 접종이 중요하다고 안내했어요. 8세·6세 딸 모두 대상 나이이니 예방접종도우미(nip.kdca.go.kr)에서 가까운 병원을 찾아보세요.</div><div class="ask">아이랑 이야기: 주사를 맞을 때 마음이 덜 무서워지는 방법은 뭘까?</div><a class="more" href="https://www.kdca.go.kr/bbs/kdca/42/312308/artclView.do?layout=unknown" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">대통령이 집값 하락에 대비한 공공 매입임대를 검토한다고 밝혔어요</div></div><div class="body">머니투데이에 따르면 이재명 대통령은 29일 출입기자단과의 북악산 산행에서 부동산이 고평가돼 있다며 충격을 줄일 대책이 필요하다고 말했어요. 집값이 일정 수준 아래로 떨어지면 공공이 사들여 임대로 돌리는 방안을 내부에서 검토 중이고, 전월세 대책은 관계부처에 마련하라고 지시했다고 해요. 한 매체의 보도이고 검토 단계라서 확정된 정책은 아니에요.</div><a class="more" href="https://www.mt.co.kr/politics/2026/11/30/2026112919384078172" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">기능사 제4회 실기시험 마지막 날, 청소년상담사 면접도 오늘이에요, D-day예요</div></div><div class="body">Q-Net 11월 시험일정표에 따르면 기능사 제4회 실기 시험기간은 11월 14일부터 오늘(30일)까지예요. 청소년상담사 제25회 면접시험도 오늘 치러져요.</div><a class="more" href="https://www.q-net.or.kr/crf021.do?id=crf02103" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">월요일 아침이에요. 바쁜 한 주의 시작, 아이 손 한번 꼭 잡아 주고 따뜻한 한 주 보내요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
