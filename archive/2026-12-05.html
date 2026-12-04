@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-05</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 5일 토요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 5일 토요일이에요. 비 오는 주말에 갈 수원 실내 나들이 후보와 영유아 노로바이러스 주의 소식, 다음 주 자격시험 일정을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/5)
+📰 전남일보·뉴스1에 따르면 OECD가 한국의 올해 성장률 전망을 3.8%(9월 3.7%), 내년 전망을 3.1%(9월 2.6%)로 높였어요.
+🏠 수원문화재단 안내에 따르면 12월 5일부터 19일까지 매주 토요일 오후 1시~4시 30분 정조테마공연장 어울마당에서 전통놀이를 체험하고, …
+🧸 이투데이에 따르면 복지부가 12월 3일 2027년도 예산 확정을 알리며, 아동수당·부모급여·첫만남이용권을 아동기본수당과 아이맞이지원금으로 …
+🩺 질병관리청은 12월 4일 보도자료에서 노로바이러스 환자가 늘고 있다며, 표본감시 기준 48주(11월 22~28일) 환자가 176명으로 47…
+📈 굿뉴스1·YTN에 따르면 코스피는 5.01% 내린 5,241.55, 코스닥은 5.92% 내린 711.39로 마감했고, 두 시장 모두 매도 …
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">OECD가 올해 한국 성장률 전망을 3.8%로 올려 잡았어요</div></div><div class="body">전남일보·뉴스1에 따르면 OECD가 한국의 올해 성장률 전망을 3.8%(9월 3.7%), 내년 전망을 3.1%(9월 2.6%)로 높였어요. 반도체 경기가 좋은 게 가장 큰 이유이고, 이 호황이 계속될지는 불확실하다고 꼽았어요.</div><a class="more" href="https://www.jnilbo.com/news/articleView.html?idxno=90000090154" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">알뜰폰 프리티에서 고객 약 5만 7천 명의 개인정보가 유출됐다고 해요</div></div><div class="body">데일리시큐에 따르면 프리티(프리텔레콤)가 11월 30일 업무시스템을 통한 무단 접근을 12월 1일 로그 분석으로 확인했고, 유출된 고객은 5만 7,731명이에요. 항목은 14개이고 암호화된 주민번호·계좌·카드·운전면허번호가 일부 포함됐는데, 계좌·카드는 36명, 주민번호는 19명이에요. 한 매체의 보도라서 프리티 공식 공지를 확인하고, 사칭 문자·전화의 링크는 누르지 마세요.</div><div class="ask">아이랑 이야기: 모르는 사람이 내 전화번호를 안다며 연락하면 어떻게 하면 좋을까?</div><a class="more" href="https://www.dailysecu.com/news/articleView.html?idxno=209971" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">수원 정조K스테이지 전통놀이 체험이 12월 19일까지 토요일마다 무료예요</div></div><div class="body">수원문화재단 안내에 따르면 12월 5일부터 19일까지 매주 토요일 오후 1시~4시 30분 정조테마공연장 어울마당에서 전통놀이를 체험하고, 관람료는 무료예요. 야외 행사인데 AccuWeather 예보로는 오늘 오후 비 확률이 82~89%라서, 오늘은 다음 주 토요일로 미루는 것도 방법이에요. 대상 연령은 원문에 없으니 문의(031-290-3577)로 확인해 주세요.</div><div class="ask">아이랑 이야기: 옛날 아이들은 어떤 놀이를 하며 놀았을까?</div><a class="more" href="https://www.swcf.or.kr/?p=29_view&amp;idx=3083&amp;listUrl=29&amp;curYear=2026&amp;curMonth=12&amp;searchDetail_flag=&amp;page=1" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">국립농업박물관 테마전 &#x27;따스하게 달그락&#x27;을 12월 13일까지 무료로 볼 수 있어요</div></div><div class="body">수원문화재단 안내에 따르면 수원 권선구 국립농업박물관 전시동 중앙홀에서 12월 13일까지 열리고, 화~일요일 오전 10시~오후 6시(입장 마감 5시)에 관람료 없이 볼 수 있어요. 비 오는 오늘 같은 날 가기 좋은 실내 전시예요. 어린이 체험 프로그램이 있는지는 원문에 없어서 가기 전에 확인해 주세요.</div><div class="ask">아이랑 이야기: 따뜻하다는 느낌이 드는 물건은 우리 집에 뭐가 있을까?</div><a class="more" href="https://www.swcf.or.kr/?p=29_view&amp;idx=3075&amp;listUrl=29&amp;curYear=2026&amp;curMonth=12&amp;searchDetail_flag=&amp;page=1" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">용인 농촌테마파크에서 오늘·내일 주말 체험을 해요</div></div><div class="body">용인시 농업기술센터 공지에 따르면 5~6일 용인농촌테마파크에서 오전 9시 30분~오후 4시 30분에 체험을 운영해요. 토·일에는 농산물 재료 음료 만들기와 곤충체험관 장수풍뎅이 애벌레 관찰이 있고, 밀짚모자 꾸미기는 일요일(6일)만이에요. 참가비·신청 방법과 야외 여부는 공지에 없고 비 예보도 있으니, 농촌테마과(031-6193-1093)에 먼저 확인해 주세요.</div><div class="ask">아이랑 이야기: 장수풍뎅이 애벌레는 어른이 되면 어떻게 달라질까?</div><a class="more" href="https://www.yongin.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1259&amp;q_clCode=-1&amp;q_bbscttSn=20261203133340434" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">2027년 7월부터 아동수당 등이 &#x27;아동기본수당&#x27;으로 합쳐질 계획이에요</div></div><div class="body">이투데이에 따르면 복지부가 12월 3일 2027년도 예산 확정을 알리며, 아동수당·부모급여·첫만남이용권을 아동기본수당과 아이맞이지원금으로 통합해 2027년 7월 시행을 목표로 한다고 했어요. 아동기본수당은 13세 미만에게 월 일반지역 20만 원·우대지역 30만 원이고, 절반은 현금, 절반은 지역사랑상품권 등으로 준다고 해요. 시행에는 별도의 법 개정이 필요하고 사실상 한 매체의 보도라서, 확정 내용은 복지부 공지로 확인해 주세요.</div><div class="ask">아이랑 이야기: 용돈의 절반은 쓰고 절반은 모으면 어떨까?</div><a class="more" href="https://www.etoday.co.kr/news/view/2656357" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">질병관리청이 영유아 시설의 노로바이러스 집단감염을 조심하라고 안내했어요</div></div><div class="body">질병관리청은 12월 4일 보도자료에서 노로바이러스 환자가 늘고 있다며, 표본감시 기준 48주(11월 22~28일) 환자가 176명으로 47주 128명보다 늘었다고 밝혔어요. 2023~2025년 어린이집·유치원 집단발생의 88.5%가 사람 간 전파였고, 질병관리청은 비누와 흐르는 물로 30초 이상 손 씻기와 음식 충분히 익혀 먹기를 당부했어요. 감염되면 12~48시간 안에 구토·설사가 나타날 수 있다고 안내했어요.</div><div class="ask">아이랑 이야기: 하루 중 언제 손을 꼭 씻어야 할까?</div><a class="more" href="https://www.kdca.go.kr/bbs/kdca/42/313689/artclView.do?layout=unknown" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">어제(4일) 코스피가 5% 넘게 떨어져 5,241.55로 마감했어요</div></div><div class="body">굿뉴스1·YTN에 따르면 코스피는 5.01% 내린 5,241.55, 코스닥은 5.92% 내린 711.39로 마감했고, 두 시장 모두 매도 사이드카(급변할 때 일부 매매를 잠시 멈추는 장치)가 발동됐어요. 코스피는 장중 5,682.55까지 올랐다가 오후에 급락했고, 외국인은 5거래일 연속 순매수 뒤 순매도로 돌아섰어요. 오픈AI 매출이 정체됐다는 WSJ 보도가 계기로 전해졌지만 소식통 보도라서, 변동이 큰 구간이니 큰 흐름만 참고해 주세요.</div><a class="more" href="https://www.goodnews1.com/news/articleView.html?idxno=467042" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">미국 11월 일자리가 6천 명 줄었는데도 12월 금리 인상 전망은 그대로예요</div></div><div class="body">YTN·뉴스핌에 따르면 미국 11월 비농업 고용이 6,000명 줄어 4개월 만에 감소했고 실업률은 4.0%였어요. 그래도 12월 8~9일 연준 회의에서 0.25%p 올릴 거라는 전망이 이어지고 있고, 한국경제는 CME 기준 확률을 94.6%로 전했어요. 이 확률은 한 매체의 요약 기준이라, 결과는 회의가 끝난 뒤에 확인해 주세요.</div><a class="more" href="https://www.ytn.co.kr/_ln/0104_202612050037016306" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">국내여행안내사 26회 면접시험이 12월 12일(토)이에요, D-7이에요</div></div><div class="body">Q-Net 시험일정에 따르면 면접은 12월 12일 토요일이고, 면접 합격자 발표는 12월 30일부터 내년 2월 27일까지예요. 필기 합격자 발표는 12월 2일부터 시작됐어요.</div><a class="more" href="https://q-net.or.kr/man001.do?gId=40&amp;gSite=L" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">토요일 아침이에요. 비 오는 날엔 아이와 따뜻한 간식을 나눠 먹으며 느긋하게 쉬어 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
