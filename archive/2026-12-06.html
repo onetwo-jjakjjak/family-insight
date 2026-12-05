@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-06</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 6일 일요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 6일 일요일이에요. 수원 도서관 프로그램과 정부24 AI 서류 발급 소식, 아동기본수당 변동, 다음 주 경제 일정을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/6)
+📰 제민일보에 따르면 국무조정실이 4일 공공누리집 이용환경 개선위원회에서, 정부24에서 AI 국민비서에게 필요한 서류를 설명하면 조회·발급까지…
+🏠 타임뉴스(4일 보도)에 따르면 버드내도서관은 12월 5일·12일에 &#x27;크리스마스 트리 보틀 케이크&#x27;와 원예 트리 프로그램을 열고, 호매실도서…
+🧸 이투데이·헤럴드경제에 따르면 2027년도 예산에 아동기본수당이 반영돼 월 20만 원(현금 10만 원, 지역사랑상품권 10만 원, 우대지역은…
+📈 글로벌경제신문에 따르면 한국씨티은행은 경상수지 흑자가 구조적으로 이어진다는 점을 들어 이렇게 내다봤고, 11월 말 외환보유액은 4,493억…
+🎓 Q-Net 12월 시험일정에 따르면 필기 원서접수는 12월 7일(월)부터 11일(금)까지 진행돼요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">정부24에서 AI 국민비서에게 말해 민원서류 15종을 받는 걸 추진해요</div></div><div class="body">제민일보에 따르면 국무조정실이 4일 공공누리집 이용환경 개선위원회에서, 정부24에서 AI 국민비서에게 필요한 서류를 설명하면 조회·발급까지 되도록 추진한다고 밝혔어요. 처음 대상은 민원서류 15종이고, AI로 받을 수 있는 혜택을 확인하고 일부는 따로 신청하지 않아도 받게 하는 기능도 넣을 계획이에요. 시작 시기는 기사에 나와 있지 않아요.</div><div class="ask">아이랑 이야기: 궁금한 걸 AI 비서에게 물어본다면 제일 먼저 뭐라고 물어보고 싶어?</div><a class="more" href="https://www.jemin.com/news/articleView.html?idxno=850166" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">수원 도서관에서 12월 12일 보틀 케이크 만들기와 북마켓이 열려요</div></div><div class="body">타임뉴스(4일 보도)에 따르면 버드내도서관은 12월 5일·12일에 &#x27;크리스마스 트리 보틀 케이크&#x27;와 원예 트리 프로그램을 열고, 호매실도서관은 12월 12일 &#x27;트렁크 북마켓&#x27;을 열어요. 영흥수목원·일월수목원 기획전은 12월 31일까지 볼 수 있어요. 대상 연령·참가비·예약 여부는 기사에 없고 한 매체의 보도라서, 8세·6세 딸과 함께할 수 있는지 각 기관 공지로 확인해 주세요.</div><div class="ask">아이랑 이야기: 케이크를 크리스마스 트리처럼 꾸민다면 어떤 과일을 올리고 싶어?</div><a class="more" href="https://www.timenews.co.kr/article/1779226" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요 — 아동기본수당 적용 대상에 2027년 1월 1일 이후 출생아가 소급 포함되는 쪽이에요</div></div><div class="body">이투데이·헤럴드경제에 따르면 2027년도 예산에 아동기본수당이 반영돼 월 20만 원(현금 10만 원, 지역사랑상품권 10만 원, 우대지역은 월 30만 원)으로 정해졌고, 정부안의 7월 1일 이후 출생아 대신 2027년 1월 1일 이후 출생아까지 소급 지원하는 쪽이에요. 2026년 12월 31일 이전 출생아는 기존 체계가 유지되고, 아동수당법 개정안은 12월 1일 국회 상임위 소위를 통과했지만 본회의 의결은 확인되지 않았어요. 8세 딸에게 적용되는 금액과 시기는 단정할 수 없으니 복지부 공지로 확인해 주세요.</div><div class="ask">아이랑 이야기: 용돈을 받으면 쓸 것과 모아 둘 것을 어떻게 나누면 좋을까?</div><a class="more" href="https://www.etoday.co.kr/news/view/2656096" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">씨티은행은 원·달러 환율이 6~12개월 안에 1,270원까지 내려갈 거라고 전망했어요</div></div><div class="body">글로벌경제신문에 따르면 한국씨티은행은 경상수지 흑자가 구조적으로 이어진다는 점을 들어 이렇게 내다봤고, 11월 말 외환보유액은 4,493억 달러로 61억 달러 늘어 2022년 4월 이후 가장 크게 증가했어요. 한국경제TV에 따르면 NH투자증권은 내년 2분기 평균 1,320원, 4분기 1,370원으로 봐서 전망이 엇갈려요. 전망일 뿐이라 해외 여행·환전 계획이 있다면 참고만 해 주세요.</div><a class="more" href="https://www.getnews.co.kr/news/articleView.html?idxno=889664" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">다음 주에 한국 3분기 성장률 잠정치와 미국 금리 결정이 나와요</div></div><div class="body">헤럴드경제에 따르면 12월 8일 한국은행이 10월 국제수지를, 9일 3분기 GDP 잠정치(속보치는 전기 대비 1.0%)를 발표하고, 12월 10일(한국시간)에 미국 연준 금리 결정이 나와요. 한국경제TV는 같은 날 미국 11월 소비자물가(CPI)와 브로드컴 실적도 예정돼 있다고 전했어요. 일정은 기사 기준이라 바뀔 수 있어요.</div><a class="more" href="https://biz.heraldcorp.com/article/10960195?ref=naver" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">사회복지사 1급 제25회 필기 원서접수가 내일(12월 7일)부터 11일까지예요, D-1이에요</div></div><div class="body">Q-Net 12월 시험일정에 따르면 필기 원서접수는 12월 7일(월)부터 11일(금)까지 진행돼요.</div><a class="more" href="https://www.q-net.or.kr/crf021.do?id=crf02103" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">일요일 아침이에요. 한 주를 시작하기 전에 아이와 따뜻한 차 한 잔 나누고, 책 한 권 같이 읽어 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
