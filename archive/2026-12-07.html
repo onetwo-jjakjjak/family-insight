@@ -1,0 +1,75 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-07</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 7일 월요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 7일 월요일이에요. 이번 주 비 소식과 수원 강수 기록, 미국 금리와 연말 대출 소식, 자격시험 접수 일정을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/7)
+📰 아주경제에 따르면 과기정통부의 2027년 확정 AI 예산은 9조 4,361억 원으로, 올해 5조 938억 원보다
+🏠 서울신문·국제뉴스에 따르면 7~8일 수도권에 5~20mm의 비가 오고 8일 오후에 대부분 그쳐요.
+📈 SBS·연합뉴스에 따르면 트럼프 대통령은 현지 시간 6일 SNS에 &#x27;미국 금리가 너무 높다&#x27;며 대폭 인하를 요구했어요.
+🎓 한국생산성본부(KPC)에 따르면 ITQ·AI-POT·CAD실무능력평가·SW코딩자격 접수는 12월 3일부터 9일까지이고, 시험일은 2027년…
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">내년 과기정통부 AI 예산이 9조 4천억 원으로 올해보다 85% 늘었어요</div></div><div class="body">아주경제에 따르면 과기정통부의 2027년 확정 AI 예산은 9조 4,361억 원으로, 올해 5조 938억 원보다 85.2% 늘었어요. 이 중 GPU(AI 계산용 반도체) 관련 예산이 4조 2,385억 원으로 약 45%를 차지해요. 한 매체의 보도라서 세부 수치는 큰 흐름만 참고해 주세요.</div><div class="ask">아이랑 이야기: 컴퓨터가 똑똑해지려면 무엇이 필요할까?</div><a class="more" href="https://www.ajunews.com/view/20261204152812910" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">수도권은 오늘·내일 비가 오고, 10일 이후엔 북부부터 눈이 올 수 있어요</div></div><div class="body">서울신문·국제뉴스에 따르면 7~8일 수도권에 5~20mm의 비가 오고 8일 오후에 대부분 그쳐요. 9~10일 오전까지 다시 비가 오고, 10일 이후 수도권 북부는 눈으로 바뀔 수 있다고 해요. 기온은 전국 기준 오늘 아침 7~15도, 낮 9~19도로 포근하고, 대설·한파 특보는 확인되지 않았어요. 기사에 경기 남부는 따로 구분돼 있지 않으니 등원 전에 동네예보를 한 번 더 봐 주세요.</div><div class="ask">아이랑 이야기: 비가 눈으로 바뀌는 건 어떤 날씨일 때일까?</div><a class="more" href="https://seoul.co.kr/news/society/2026/12/07/20261207010006" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">지난 5일 수원에 하루 50.6mm 비가 와서 12월 하루 비 기록을 새로 썼어요</div></div><div class="body">OBC 더원방송에 따르면 5일 수원 하루 강수량이 50.6mm로, 종전 12월 최고였던 32.6mm(2016년)를 넘었어요. 서울신문은 같은 날 전국 주요 관측소 97곳 중 38곳에서 12월 기록이 바뀌었다고 전했어요. 이번 주에도 비가 이어지니 하천 주변과 지하 주차장 근처는 조심하고, 야외 나들이는 비가 그친 뒤로 잡는 게 좋아요.</div><div class="ask">아이랑 이야기: 비가 아주 많이 온 날엔 어디가 위험할까?</div><a class="more" href="https://www.theonetv.kr/news/articleView.html?idxno=256841" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">트럼프 대통령이 연준에 금리를 크게 내리라고 했지만, 시장은 이번 회의에서 인상을 예상해요</div></div><div class="body">SBS·연합뉴스에 따르면 트럼프 대통령은 현지 시간 6일 SNS에 &#x27;미국 금리가 너무 높다&#x27;며 대폭 인하를 요구했어요. 그런데 CME 페드워치 기준으로는 이번 연준 회의에서 금리 인상 확률이 100%로 반영돼 있어요. 결과는 10일 전후로 나오니 회의가 끝난 뒤에 확인해 주세요.</div><a class="more" href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008880088" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">5대 은행 가계대출이 올해 7.9조 원 늘어서, 연말에 대출 문턱이 높아질 수 있대요</div></div><div class="body">이코노믹리뷰에 따르면 5대 은행의 정책성 상품 제외 가계대출이 올해 7.9조 원 늘었어요. 금융당국이 증가 목표를 4조 3,400억 원에서 7조 1,100억 원으로 올렸는데, 2곳은 이를 넘겼다고 해요. 연말에 대출 심사가 까다로워질 가능성이 있다고 하니, 대출 계획이 있다면 은행에 미리 확인해 보세요.</div><a class="more" href="https://www.econovill.com/news/articleView.html?idxno=759759" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">개인 투자자가 7~11월 미국 주식·채권을 32조 원 넘게 순매수했어요</div></div><div class="body">중앙일보에 따르면 하반기 개인투자자의 미국 주식·채권 순매수가 약 32조 8천억 원으로 역대 최대예요. 상반기 1,500원대였던 원·달러 환율이 1,300원대로 내려온 것이 배경으로 전해졌어요. 집계 기간과 세부 수치는 보도마다 조금 달라서 큰 흐름만 참고해 주세요.</div><a class="more" href="https://www.joongang.co.kr/article/25485066" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">KPC ITQ·AI-POT 등 2027년 제1회 정기시험 접수가 12월 9일에 마감돼요, D-2예요</div></div><div class="body">한국생산성본부(KPC)에 따르면 ITQ·AI-POT·CAD실무능력평가·SW코딩자격 접수는 12월 3일부터 9일까지이고, 시험일은 2027년 1월 9일이에요.</div><a class="more" href="https://license.kpc.or.kr/" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">KPC ERP정보관리사·GTQ 접수는 12월 23일부터 30일까지예요, D-16이에요</div></div><div class="body">한국생산성본부(KPC)에 따르면 2027년 제1회 ERP정보관리사·GTQ 정기시험 접수는 12월 23일부터 30일까지이고, 시험일은 2027년 1월 23일이에요.</div><a class="more" href="https://license.kpc.or.kr/" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">월요일 아침이에요. 비 오는 출발길, 아이 우산 한 번 더 챙겨 주고 따뜻한 한 주 보내요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
