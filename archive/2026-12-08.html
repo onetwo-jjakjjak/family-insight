@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-08</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 8일 화요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 8일 화요일이에요. 태장초 돌봄 설문과 취학통지서 일정, 수원시 무상 인터넷 강의 소식, 원화 값과 토지거래허가구역 소식을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/8)
+📰 헤럴드경제·세계일보에 따르면 재정경제부가 7일 &#x27;공공기관 AI·스마트기기 등 활용 부정행위 방지 가이드라인&#x27; 시행을 밝혔어요.
+🏠 중앙신문에 따르면 2027년 7월 1일부터 중위소득 120% 이하 가구의 만 6~64세가 대상이에요.
+🧸 태장초 가정통신문에 &#x27;2027학년도 수원 온동네 돌봄·교육센터 운영 방안 설문조사&#x27;가 12월 7일 게시됐어요.
+🩺 질병관리청 국가건강정보포털은 외출 후 흐르는 물에 60초 이상 손 씻기, 씻지 않은 손으로 얼굴 만지지 않기, 기침 예절 지키기, 열이나 …
+📈 대구신문·서울신문에 따르면 7일 서울 외환시장에서 원·달러 환율은 1,314.4원으로 마감했고, 장중에는 1,312.8원까지 내려갔어요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">공공기관 채용시험에서 스마트워치·스마트안경도 거둬 가고 금속탐지기로 검사해요</div></div><div class="body">헤럴드경제·세계일보에 따르면 재정경제부가 7일 &#x27;공공기관 AI·스마트기기 등 활용 부정행위 방지 가이드라인&#x27; 시행을 밝혔어요. 3일 각 기관에 배포했고 진행 중인 채용시험부터 바로 적용돼요. 입실할 때 휴대전화·스마트워치·스마트안경을 수거하고 응시자 전원을 금속탐지기로 검사하며, 답안지는 실물과 스캔본을 영구 보존해요.</div><div class="ask">아이랑 이야기: 시험을 볼 때 모두가 같은 규칙을 지키는 게 왜 중요할까?</div><a class="more" href="https://biz.heraldcorp.com/article/10961670" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">수원시가 2027년 7월부터 중위소득 120% 이하 가구에 무상 인터넷 강의를 제공해요</div></div><div class="body">중앙신문에 따르면 2027년 7월 1일부터 중위소득 120% 이하 가구의 만 6~64세가 대상이에요. 초·중·고 학생은 교과과정 강의(평균 80만 원 상당), 청년과 40~64세는 어학·자격증 강의(평균 20만 원 상당) 수강권을 받아요. 신청 방법과 인원은 기사에 나와 있지 않고 한 매체의 보도라서, 소득 조건이 맞는지는 내년 상반기 수원시 공고로 확인해 주세요.</div><div class="ask">아이랑 이야기: 인터넷으로 수업을 들으면 학교 수업과 뭐가 다를까?</div><a class="more" href="https://www.jasm.co.kr/news/view/327644/%EC%88%98%EC%9B%90%EC%8B%9C-%EB%82%B4%EB%85%84-%EC%9E%84%EC%8B%A0%EB%B6%80-2000%EB%AA%85-%EA%B0%80%EC%82%AC%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B4%EC%9A%A9%EB%A3%8C-%EC%B5%9C%EB%8C%80-20%EB%A7%8C%EC%9B%90-%EC%A7%80%EC%9B%90-2026" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">태장초에 2027학년도 수원 온동네 돌봄·교육센터 운영 방안 설문이 올라왔어요</div></div><div class="body">태장초 가정통신문에 &#x27;2027학년도 수원 온동네 돌봄·교육센터 운영 방안 설문조사&#x27;가 12월 7일 게시됐어요. 내년 돌봄 운영에 학부모 의견을 낼 수 있는 창구예요. 설문 마감일과 대상 학년은 목록에서 확인되지 않으니, 가정통신문 본문을 열어 마감 전에 답해 주세요.</div><div class="ask">아이랑 이야기: 학교가 끝난 뒤에 어떤 곳이 있으면 제일 좋을까?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5578&amp;bbsId=3469" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요 — 취학통지서 발급은 12월 20일까지이고, 태장초 예비소집 안내도 올라왔어요</div></div><div class="body">교육부와 파이낸셜뉴스에 따르면 2027학년도 취학통지서는 정부24에서 12월 20일까지 발급받을 수 있고, 예비소집은 학교별로 12월~내년 1월에 해요. 태장초는 11월 9일 &#x27;2027학년도 신입생 예비소집일 안내&#x27;를 게시했는데 날짜·시간·장소는 목록에서 확인되지 않아요. 내년 입학 대상인 6세 딸의 일정이니 학교 게시글 본문을 열어 확인해 주세요.</div><div class="ask">아이랑 이야기: 초등학교에 가면 제일 기대되는 게 뭐야?</div><a class="more" href="https://www.moe.go.kr/boardCnts/listRenew.do?boardID=294&amp;m=020402&amp;s=moe" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요 — 질병관리청이 안내한 호흡기 감염병 기본 예방수칙</div></div><div class="body">질병관리청 국가건강정보포털은 외출 후 흐르는 물에 60초 이상 손 씻기, 씻지 않은 손으로 얼굴 만지지 않기, 기침 예절 지키기, 열이나 호흡기 증상이 있을 때 마스크 쓰기를 안내하고 있어요. 같은 기관의 보도자료에는 비누로 30초 이상 씻기라고 나와서 자료마다 시간 표기가 달라요. 이 글은 포털 기준이에요.</div><div class="ask">아이랑 이야기: 손을 씻을 때 노래를 부르면 시간을 어떻게 잴 수 있을까?</div><a class="more" href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6680" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">원·달러 환율이 1,314.4원으로 2년 2개월 만에 가장 낮아졌어요</div></div><div class="body">대구신문·서울신문에 따르면 7일 서울 외환시장에서 원·달러 환율은 1,314.4원으로 마감했고, 장중에는 1,312.8원까지 내려갔어요. 미국 11월 고용이 부진했고 수출업체의 달러 매도 물량이 나온 것이 배경으로 전해졌어요. 해외 여행이나 환전 계획이 있다면 참고해 보세요.</div><a class="more" href="https://www.idaegu.co.kr/news/articleView.html?idxno=567608" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">토지거래허가구역이 12월 31일 끝나는데, 연장 여부는 이달 중 정해져요</div></div><div class="body">머니투데이·이데일리에 따르면 서울 25개구와 경기 12개 시군구의 토지거래허가구역이 12월 31일 만료되고, 국토교통부는 이달 중 연장 여부를 결정할 방침이에요. 한국부동산원 조사로 서울 아파트값은 11월 30일 기준 -0.01%로 94주 연속 상승이 끝났어요. 우리 동네가 대상 지역에 들어가는지는 국토교통부 공고에서 확인해 주세요.</div><a class="more" href="https://www.mt.co.kr/estate/2026/12/08/2026120719505179637" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">어제(7일) 코스피는 5,223.94로 마감했고 장중 출렁였어요</div></div><div class="body">경북매일 등에 따르면 7일 코스피는 0.34% 내린 5,223.94, 코스닥은 0.58% 내린 707.27로 마감했어요. 코스피는 장중 5,128.12까지 밀렸다가 낙폭을 일부 만회했고, 반도체주 약세와 미국 금리 회의 경계가 배경으로 전해졌어요. 일부 수치는 매체마다 달라서 큰 흐름만 참고해 주세요.</div><a class="more" href="https://www.kbmaeil.com/article/20261207500741" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">한국사능력검정시험 제81회 합격자 발표가 12월 11일(금)이에요, D-3이에요</div></div><div class="body">한국사능력검정시험 일정에 따르면 제81회는 11월 28일 심화(1~3급)만 시행됐고, 합격자 발표는 12월 11일 금요일이에요.</div><a class="more" href="https://www.historyexam.go.kr/pageLink.do?link=examSchedule" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">빅데이터분석기사 제13회 실기 합격(예정)자 발표가 12월 18일(금)이에요, D-10이에요</div></div><div class="body">데이터자격검정 일정표에 따르면 제13회 실기 시험은 11월 28일에 치러졌고, 합격(예정)자 발표는 12월 18일 금요일이에요.</div><a class="more" href="https://www.dataq.or.kr/www/accept/schedule.do" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">화요일 아침이에요. 오늘은 아이와 학교 가는 길에 좋아하는 노래를 같이 흥얼거리며 따뜻하게 하루를 시작해 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
