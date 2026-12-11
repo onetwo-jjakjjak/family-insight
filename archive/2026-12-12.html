@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-12</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 12일 토요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 12일 토요일이에요. 추운 주말 아침 수원 실내 나들이, 독감 예방접종 안내, 휘발유값 인하 소식을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/12)
+📰 더팩트·전자신문에 따르면 SK텔레콤·KT·카카오가 각각 이끄는 3개 컨소시엄이 전화·문자·TV·카카오톡 등으로 &#x27;모두의 AI&#x27;를 무료로 제…
+🏠 기상청 예보를 인용한 연합뉴스에 따르면 12일(토) 수원은 맑다가 오후부터 구름이 많아지고, 아침 최저 -1도·낮 최고 7도예요.
+🧸 태장초 늘봄학교 게시판에 11일 &#x27;2027학년도 방과후, 맞춤형 프로그램 선정 수요조사 결과&#x27;가 새로 게시됐어요.
+🩺 질병관리청은 11일 49주차(11월 29일~12월 5일) 인플루엔자 주간 입원환자가 1,738명으로 2020년 1월 이후 가장 높은 수준이…
+📈 서울경제·동아일보에 따르면 정부는 12일 0시부터 휘발유·경유·등유 최고가격을 리터당 60원 낮췄고, 휘발유는 1,724원, 경유는 1,7…
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">정부가 만든 &#x27;모두의 AI&#x27;가 14일 공개되고 15일 정식 출시돼요</div></div><div class="body">더팩트·전자신문에 따르면 SK텔레콤·KT·카카오가 각각 이끄는 3개 컨소시엄이 전화·문자·TV·카카오톡 등으로 &#x27;모두의 AI&#x27;를 무료로 제공해요. 14일 공개행사를 열고 이튿날 정식 출시할 예정이에요. 함께 열린 전국민 AI 경진대회에는 목표(200만 명)의 약 2.5배인 500만 명이 참여했다고 해요.</div><div class="ask">아이랑 이야기: AI에게 한 가지만 물어볼 수 있다면 뭐라고 물어볼까?</div><a class="more" href="https://news.tf.co.kr/read/economy/2400120.htm" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘 수원은 아침 영하 1도, 빙판길을 조심하세요</div></div><div class="body">기상청 예보를 인용한 연합뉴스에 따르면 12일(토) 수원은 맑다가 오후부터 구름이 많아지고, 아침 최저 -1도·낮 최고 7도예요. 빙판길과 도로 살얼음을 조심하라는 당부가 있었어요. 13일(일) 수원 수치는 기사에서 확인되지 않았고, 비 소식은 남부 지역부터 전해졌어요.</div><div class="ask">아이랑 이야기: 얼음 위에서 넘어지지 않으려면 어떻게 걸으면 좋을까?</div><a class="more" href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1453088" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">타임빌라스 수원에서 오늘·내일 &#x27;정조대왕 거둥 갈라쇼&#x27;를 해요</div></div><div class="body">타임뉴스에 따르면 수원문화재단이 12일(토)·13일(일) 12시와 14시, 하루 두 번 행사를 열어요. 정조대왕과 혜경궁 홍씨, 취타대 등이 3층에서 1층까지 행렬하고, 1층 무대에서 한국무용과 퓨전국악 공연이 이어지며 끝나고 기념촬영도 할 수 있어요. 요금과 예약 정보는 기사에 없고 한 매체의 보도라서, 가기 전에 수원문화재단 공지로 확인해 주세요.</div><div class="ask">아이랑 이야기: 옛날 왕의 행차에는 어떤 사람들이 함께 걸었을까?</div><a class="more" href="https://www.timenews.co.kr/article/1788509" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">태장초 늘봄학교에 2027학년도 방과후·맞춤형 프로그램 수요조사 결과가 올라왔어요</div></div><div class="body">태장초 늘봄학교 게시판에 11일 &#x27;2027학년도 방과후, 맞춤형 프로그램 선정 수요조사 결과&#x27;가 새로 게시됐어요. 선정된 프로그램 목록과 다음 신청 일정은 목록에서 확인되지 않아요. 8세 딸이 들을 수 있는 프로그램이 있는지 본문을 열어 확인해 주세요.</div><div class="ask">아이랑 이야기: 학교가 끝난 뒤에 제일 배워 보고 싶은 건 뭐야?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5761&amp;bbsId=3590" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">질병관리청이 독감 입원환자가 7년 만에 가장 많다며 어린이 예방접종을 권고했어요</div></div><div class="body">질병관리청은 11일 49주차(11월 29일~12월 5일) 인플루엔자 주간 입원환자가 1,738명으로 2020년 1월 이후 가장 높은 수준이라고 발표했어요. 질병관리청은 65세 이상, 임신부, 생후 6개월~14세 어린이에게 국가예방접종을 권고했고, 주소지와 관계없이 가까운 위탁의료기관이나 보건소에서 맞을 수 있다고 안내했어요. 접종 가능 여부는 관할 보건소나 예방접종도우미(nip.kdca.go.kr)에서 확인하라고 했어요.</div><div class="ask">아이랑 이야기: 주사를 맞을 때 덜 무서우려면 어떻게 하면 좋을까?</div><a class="more" href="https://www.kdca.go.kr/bbs/kdca/42/313801/artclView.do?layout=unknown" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">오늘부터 휘발유·경유 최고가격이 리터당 60원 내려가요</div></div><div class="body">서울경제·동아일보에 따르면 정부는 12일 0시부터 휘발유·경유·등유 최고가격을 리터당 60원 낮췄고, 휘발유는 1,724원, 경유는 1,713원이에요. 적용 기간은 2주로 줄었고, 약 반년 만의 인하예요. 국제 유가와 환율 하락이 배경으로 전해졌어요.</div><a class="more" href="https://www.sedaily.com/article/20125818" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">어제(11일) 코스피가 5.36% 내려 5,064.32로 마감했어요</div></div><div class="body">동아일보·KBS 등에 따르면 장 시작 7분 만에 매도 사이드카(급변할 때 일부 매매를 잠시 멈추는 장치)가 발동됐고, 외국인은 2조 6,909억 원어치를 순매도했어요. 삼성전자는 5.89%, SK하이닉스는 8.12% 내렸어요. AI 데이터센터 자금 조달 우려가 원인으로 지목됐고, 변동이 큰 구간이라 큰 흐름만 참고해 주세요.</div><a class="more" href="https://www.donga.com/news/Economy/article/all/20261211/135187452/2" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">오늘(12일) 제26회 호텔·국내여행안내사 면접시험이 있고 발표는 30일이에요</div></div><div class="body">Q-Net 일정에 따르면 12일(토) 호텔관리사·호텔경영사·국내여행안내사·호텔서비스사 제26회 면접이 치러지고, 합격자 발표는 12월 30일(수)이에요. 청소년지도사 제34회 면접도 12월 7일부터 12일까지 진행되고 발표는 같은 30일이에요.</div><a class="more" href="https://www.q-net.or.kr/crf021.do?id=crf02103" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">토요일 아침이에요. 추운 날엔 아이 손을 꼭 잡고 따뜻한 곳에서 함께 웃는 하루를 보내요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
