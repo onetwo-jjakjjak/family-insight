@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-13</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 13일 일요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 13일 일요일이에요. 오늘 수원 날씨와 모두의 AI 공개 소식, 태장초 돌봄·방학 프로그램 안내를 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/13)
+📰 ZDNet Korea에 따르면 과기정통부와 SK텔레콤·KT·카카오 컨소시엄이 14일 공개하고 15일 정식 출시해요.
+🏠 파이낸셜뉴스·경향신문에 따르면 13일(일) 수원은 최저 1도·최고 9도로 예보됐어요.
+🧸 정책브리핑·파이낸셜뉴스에 따르면 12월 1일부터 정부24에서 학교돌봄과 지역돌봄기관을 한 화면에서 찾아보고 서류도 온라인으로 낼 수 있어요.
+📈 파이낸셜뉴스·아시아경제에 따르면 11일 브렌트유 2월물은 6% 내린 배럴당 84.77달러, WTI 1월물은 5.75% 내린 77.20달러로…
+🎓 Q-Net 일정에 따르면 필기 원서접수는 12월 7~11일에 마감됐고, 빈자리 추가접수는 2027년 1월 7~8일이에요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">&#x27;모두의 AI&#x27;가 내일(14일) 공개되고 15일에 정식 출시돼요</div></div><div class="body">ZDNet Korea에 따르면 과기정통부와 SK텔레콤·KT·카카오 컨소시엄이 14일 공개하고 15일 정식 출시해요. 경향신문에 따르면 대통령이 12일 &#x27;다른 나라에 의존하지 않는 우리 모두의 아이&#x27;라며 많이 이용해 달라고 당부했어요. 1일 국무회의에서는 많이 쓸수록 혜택을 주는 &#x27;데이터 배당&#x27;을 검토한다는 언급도 있었어요.</div><div class="ask">아이랑 이야기: AI에게 오늘 하나만 물어볼 수 있다면 뭐라고 물어볼까?</div><a class="more" href="https://www.khan.co.kr/article/202612122101001/" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘 수원은 최저 1도·최고 9도, 밤부터 바람이 세져요</div></div><div class="body">파이낸셜뉴스·경향신문에 따르면 13일(일) 수원은 최저 1도·최고 9도로 예보됐어요. 13일 밤부터 전국 대부분에 순간풍속 초속 15m 안팎의 강한 바람이 불고, 경기 남부는 밤부터 14일 새벽 사이 0.1mm 미만의 빗방울이 떨어지는 곳이 있다고 해요. 예보는 바뀔 수 있으니 나가기 전에 동네예보를 한 번 더 확인해 주세요.</div><div class="ask">아이랑 이야기: 바람이 센 날엔 모자와 목도리를 어떻게 하면 좋을까?</div><a class="more" href="https://www.fnnews.com/news/202612111712572234" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요 — 정부24에서 &#x27;온동네 돌봄&#x27;을 한 번에 조회·신청할 수 있어요</div></div><div class="body">정책브리핑·파이낸셜뉴스에 따르면 12월 1일부터 정부24에서 학교돌봄과 지역돌봄기관을 한 화면에서 찾아보고 서류도 온라인으로 낼 수 있어요. 3개월 시범운영이고, 학교돌봄은 학교별로 기존 신청 방식과 함께 운영돼요. 태장초 돌봄은 학교 가정통신문도 같이 확인해 주세요.</div><div class="ask">아이랑 이야기: 학교가 끝난 뒤에 어디서 무엇을 하면 제일 좋을까?</div><a class="more" href="https://www.korea.kr/multi/visualNewsView.do?newsId=148976886" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">태장초 초1~2 맞춤형 프로그램 겨울방학 수강신청 안내가 올라와 있어요</div></div><div class="body">태장초 늘봄 게시판에 12월 1일 겨울방학 기간 수강신청 안내가 게시됐고, 대상은 1~2학년이에요. 8세 딸이 해당될 수 있어요. 신청 마감일은 목록에 없으니 게시물 본문을 열어 마감 전에 꼭 확인해 주세요.</div><div class="ask">아이랑 이야기: 겨울방학에 제일 해 보고 싶은 게 뭐야?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5761&amp;bbsId=3590" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">디지털 성범죄 피해 상담 대표번호는 1366이에요</div></div><div class="body">성평등가족부 정책 안내에 따르면 디지털 성범죄 피해 상담 대표번호는 1366이에요. 아동·청소년 성착취물은 신속 삭제와 상담으로 대응하는 방향으로 발표됐지만 시행일은 밝혀지지 않았어요. 태장초가 12월 8일 올린 관련 가정통신문 본문도 함께 열어 보세요.</div><div class="ask">아이랑 이야기: 불편한 일이 생기면 누구에게 제일 먼저 말하면 좋을까?</div><a class="more" href="https://www.korea.kr/multi/visualNewsView.do?newsId=148958837" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">국제유가가 6% 급락해 넉 달 만에 가장 낮아졌어요</div></div><div class="body">파이낸셜뉴스·아시아경제에 따르면 11일 브렌트유 2월물은 6% 내린 배럴당 84.77달러, WTI 1월물은 5.75% 내린 77.20달러로 8월 초 이후 가장 낮았어요. 미 하원의 대이란 군사행동 제한 결의안 통과와 이스라엘 총리 교체로 이란 전쟁이 누그러질 거라는 기대가 반영됐다고 해요. 지정학 변수에 따라 크게 출렁이는 값이라 참고만 해 주세요.</div><a class="more" href="https://www.fnnews.com/news/202612120511497374" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">12월 1~10일 반도체 수출이 181억 달러로 역대 최대래요</div></div><div class="body">SBS에 따르면 관세청 잠정치로 12월 1~10일 수출은 377억 달러로 83.4% 늘었고, 반도체는 181억 2,300만 달러로 243.8% 늘었어요. 반도체가 전체 수출의 48% 이상을 차지했어요. 한 매체 보도이고 관세청 원문은 확인되지 않아, &#x27;역대 최대&#x27;는 큰 흐름만 참고해 주세요.</div><a class="more" href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008888824" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">사회복지사 1급 제25회 정기 접수는 끝났고, 빈자리 접수는 1월 7~8일이에요</div></div><div class="body">Q-Net 일정에 따르면 필기 원서접수는 12월 7~11일에 마감됐고, 빈자리 추가접수는 2027년 1월 7~8일이에요. 필기시험은 1월 16일, 합격예정자 발표는 2월 17일~3월 23일이에요.</div><a class="more" href="https://q-net.or.kr/man001.do?gId=52&amp;gSite=L" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">일요일 아침이에요. 바람이 불기 전 낮에 아이 손을 잡고 짧게 산책하고, 저녁엔 따뜻하게 함께 쉬어 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
