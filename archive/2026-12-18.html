@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-18</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 18일 금요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 18일 금요일이에요. 광교 주말 장터와 추운 주말 날씨, 태장초 체험·돌봄 안내, 겨울철 건강 수칙을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/18)
+🏠 뉴스핌·아시아경제에 따르면 18일(금)~19일(토) 매일 오전 11시~오후 5시에 광교 경기융합타운 경기도담뜰·광장에서 도내 소상공인 40…
+🧸 태장초 가정통신문에 9일 &#x27;12월 겨울 ON!
+🩺 질병관리청은 12월 1일 자료에서 RSV(호흡기세포융합바이러스) 입원환자가 4주 연속 늘었고, 최근 4주 입원환자 582명 중 0~6세가 …
+📈 헤럴드경제에 따르면 코스피는 2.26% 올라 5,153.66으로 마감했고, 외국인은 10거래일째 팔았지만 기관이 8,370억 원어치를 사들…
+🎓 데이터자격검정 일정표에 따르면 11월 28일에 치른 제13회 실기시험의 합격(예정)자 발표가 오늘이에요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">광교 경기융합타운에서 오늘·내일 연말 플리마켓이 열려요</div></div><div class="body">뉴스핌·아시아경제에 따르면 18일(금)~19일(토) 매일 오전 11시~오후 5시에 광교 경기융합타운 경기도담뜰·광장에서 도내 소상공인 40여 곳이 참여하는 &#x27;경기 온(溫) 잇 마켓&#x27;이 열려요. 크리스마스 트리 무드등·미니 정원·천연비누 만들기 체험부스도 있어요. 참가비·주차·체험 연령은 기사에 없으니 가기 전에 주최 측 공지로 확인해 주세요.</div><div class="ask">아이랑 이야기: 나만의 무드등을 만든다면 어떤 색으로 만들고 싶어?</div><a class="more" href="https://www.newspim.com/news/view/20261217000873" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">토요일 아침은 영하권이고, 일요일엔 비나 눈이 올 수 있어요</div></div><div class="body">파이낸셜뉴스·세계일보에 따르면 19일(토) 전국 아침 기온은 영하 8도~영상 2도, 서울은 아침 영하 4도·낮 1도로 예보됐어요. 20일(일) 새벽 남부·강원부터 시작해 오후엔 전국 대부분에 비 또는 눈이 오고, 경기 남부도 비나 눈이 올 수 있다고 해요. 수원·화성·용인 예보는 기사에 없으니 나가기 전에 기상청 동네예보를 확인해 주세요.</div><div class="ask">아이랑 이야기: 눈이 오는 날엔 뭘 하고 놀고 싶어?</div><a class="more" href="https://www.fnnews.com/news/202612171745318629" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">태장초에 &#x27;겨울 ON! 온동네 체험(천문대)&#x27; 신청 안내가 올라왔어요</div></div><div class="body">태장초 가정통신문에 9일 &#x27;12월 겨울 ON! 온동네 체험 활동(천문대) 신청 안내(1호점)&#x27;가 게시됐어요. 수원 온동네 돌봄·교육센터 체험 프로그램이에요. 대상 학년·신청 기한·참가비는 목록에서 확인되지 않아요. 8세 딸이 해당되는지 본문을 열어 기한부터 확인해 주세요.</div><div class="ask">아이랑 이야기: 밤하늘에서 제일 보고 싶은 별이나 달은 뭐야?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5578&amp;bbsId=3469" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">내년 온동네 돌봄·교육센터 운영 방안 설문이 올라와 있어요</div></div><div class="body">태장초 가정통신문에 7일 &#x27;2027학년도 수원 온동네 돌봄·교육센터 운영 방안 설문조사&#x27;가 게시됐어요. 내년 센터 운영에 대한 학부모 의견을 묻는 설문이에요. 설문 기한과 대상 학년은 목록에서 확인되지 않으니, 본문을 열어 마감 전에 확인해 주세요.</div><div class="ask">아이랑 이야기: 학교 끝나고 가고 싶은 놀이터 같은 곳이 있다면 어떤 곳이면 좋겠어?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5578&amp;bbsId=3469" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요 — 질병관리청이 RSV 감염 영유아 비중이 높다며 손씻기를 안내했어요</div></div><div class="body">질병관리청은 12월 1일 자료에서 RSV(호흡기세포융합바이러스) 입원환자가 4주 연속 늘었고, 최근 4주 입원환자 582명 중 0~6세가 506명(86.9%)이라고 밝혔어요. 아이를 만지기 전후 손을 씻고, 유행 기간엔 마스크를 쓰고, 호흡기 증상이 있는 사람과의 접촉을 피하라고 안내했어요. 두 매체 보도를 통해 확인한 내용이에요.</div><div class="ask">아이랑 이야기: 손을 씻을 때 노래 한 곡을 부르면 몇 초나 씻을 수 있을까?</div><a class="more" href="https://www.medipana.com/news/articleView.html?idxno=423097" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요 — 노로바이러스는 손씻기와 익혀 먹기, 증상 후 48시간 쉬기</div></div><div class="body">질병관리청은 12월 4일 발표에서 노로바이러스 환자가 1년 전 같은 주보다 38.6% 많다고 밝혔어요. 화장실·기저귀 교체·식사 전에 비누로 30초 이상 손을 씻고, 음식은 85도 이상에서 1분 이상 익히라고 안내했어요. 설사·구토가 멎은 뒤에도 최소 48시간은 등원·등교를 자제하라고 했어요.</div><div class="ask">아이랑 이야기: 비누로 손을 씻으면 손에 있는 보이지 않는 균이 어떻게 될까?</div><a class="more" href="https://dazabi.com/insurance_magazine/article.php?id=49056" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">어제(17일) 코스피는 5,153.66으로 올랐고, 환율은 1,344.8원으로 내렸어요</div></div><div class="body">헤럴드경제에 따르면 코스피는 2.26% 올라 5,153.66으로 마감했고, 외국인은 10거래일째 팔았지만 기관이 8,370억 원어치를 사들였어요. 뉴스1에 따르면 원/달러 환율은 5.2원 내려 1,344.8원으로 끝났고, 이틀간 28원 올랐던 흐름이 꺾였어요. 각각 한 매체 보도라서 큰 흐름만 참고해 주세요.</div><a class="more" href="https://biz.heraldcorp.com/article/10973003" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">오늘(18일) 빅데이터분석기사 제13회 실기 합격(예정)자가 발표돼요</div></div><div class="body">데이터자격검정 일정표에 따르면 11월 28일에 치른 제13회 실기시험의 합격(예정)자 발표가 오늘이에요. 응시했다면 발표 공지에서 결과를 확인하면 돼요.</div><a class="more" href="https://www.dataq.or.kr/www/accept/schedule.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">오늘(18일) 국가기술자격 기사 제3회 실기 2차 합격자도 발표돼요</div></div><div class="body">Q-Net 12월 일정표에 따르면 기사 제3회 실기시험 2차 합격자 발표가 오늘이에요(1차 발표는 11일이었어요). 일정표에는 종목명이 &#x27;기사&#x27;로만 적혀 있으니, 응시 종목은 Q-Net 종목별 안내에서 확인해 주세요.</div><a class="more" href="https://www.q-net.or.kr/crf021.do?id=crf02103" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">금요일 아침이에요. 이번 한 주도 수고했어요. 오늘 저녁엔 아이와 함께 따뜻한 차 한 잔을 나누며 한 주를 돌아봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
