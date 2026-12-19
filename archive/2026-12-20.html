@@ -1,0 +1,75 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-20</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 20일 일요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 20일 일요일이에요. 오늘 날씨, 다음 주 아이와 갈 수 있는 무료 행사, 취학통지서 마감 알림을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/20)
+📰 MBC에 따르면 정부는 LG CNS 클라우드 침해(6일)와 11월 유출 신고 건수가 작년 한 해 치를 넘은 점을 배경으로 종합대책을 발표했…
+🏠 아시아경제가 기상청 예보를 인용해 전한 보도에 따르면 오늘(20일) 아침 최저 기온은 수원 영하 5도, 서울 영하 5도, 인천 영하 6도예…
+🧸 교육부 발표를 전한 보도에 따르면 2027학년도 취학통지서는 정부24에서 오늘(20일)까지 발급할 수 있고, 우편·인편 통지도 20일까지 …
+🩺 국민건강보험공단은 일반건강검진 기간이 매년 1월 1일~12월 31일이고 확진검사는 다음 해 3월 31일까지라고 안내했어요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">정부가 해킹·개인정보 유출을 막는 종합대책을 내놨어요</div></div><div class="body">MBC에 따르면 정부는 LG CNS 클라우드 침해(6일)와 11월 유출 신고 건수가 작년 한 해 치를 넘은 점을 배경으로 종합대책을 발표했어요. 해킹 처벌을 높이고, 신고포상금제를 도입하고, 보안에 특화한 AI 모델을 내년 7월까지 만드는 방안을 추진한다고 알려졌어요. 세부 숫자는 한 매체 보도라서 더 확인이 필요해요.</div><div class="ask">아이랑 이야기: 비밀번호는 왜 다른 사람에게 알려 주면 안 될까?</div><a class="more" href="https://imnews.imbc.com/replay/2026/nwtoday/article/10001734_37012.html" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘 수원은 아침 영하 5도예요. 수원에는 비·눈 소식이 없어요</div></div><div class="body">아시아경제가 기상청 예보를 인용해 전한 보도에 따르면 오늘(20일) 아침 최저 기온은 수원 영하 5도, 서울 영하 5도, 인천 영하 6도예요. 눈이나 비는 강원 산지 쪽이고 수원은 들어 있지 않아요. 전국 낮 최고는 2~8도로만 나와 수원 낮 기온은 기사에 없으니, 오전 야외 나들이는 짧게 하고 따뜻하게 입고 나가세요.</div><div class="ask">아이랑 이야기: 영하의 아침엔 장갑이랑 목도리 중 뭐가 제일 따뜻할까?</div><a class="more" href="https://view.asiae.co.kr/article/2026121919240349432" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">경기도어린이박물관 &#x27;안녕 크리스마스&#x27;가 25일부터 27일까지 무료예요</div></div><div class="body">경기도어린이박물관 안내에 따르면 12월 25일(금)~27일(일) 성탄절 특별행사가 열리고 누구나 무료로 참여할 수 있어요. 1층 로비와 2층 교육실에서 진행하고, 트리 만들기는 만 3세 이상 어린이와 보호자가 함께해요. 장소는 용인시 기흥구 상갈로 6이고, 사전 예약이 필요한지는 안내에 없으니 가기 전에 박물관 공지로 확인해 주세요.</div><div class="ask">아이랑 이야기: 크리스마스 트리를 만든다면 제일 먼저 달고 싶은 장식은 뭐야?</div><a class="more" href="https://gcm.ggcf.kr" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">같은 박물관 &#x27;모두의 식탁&#x27;은 주말·공휴일 무료로 연말까지 운영해요</div></div><div class="body">경기도어린이박물관 안내에 따르면 상설 프로그램 &#x27;모두의 식탁&#x27;은 5세 이상 어린이가 주말·공휴일에 무료로 이용할 수 있고, 12월 31일까지 운영해요. 평일에는 같은 프로그램을 자율 체험으로 하는데 보호자 1명이 꼭 함께해야 해요. 예약 방법은 안내에 없으니 방문 전에 확인해 주세요.</div><div class="ask">아이랑 이야기: 우리 가족이 함께 차린다면 어떤 식탁을 차리고 싶어?</div><a class="more" href="https://gcm.ggcf.kr" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요 — 취학통지서 온라인 발급은 오늘 마감, 입학연기 신청은 12월 31일까지예요</div></div><div class="body">교육부 발표를 전한 보도에 따르면 2027학년도 취학통지서는 정부24에서 오늘(20일)까지 발급할 수 있고, 우편·인편 통지도 20일까지 주소지 행정복지센터에서 보내요. 예비소집은 12월~1월에 학교별로 하고 취학통지서를 들고 아이와 함께 가야 하며, 조기입학·입학연기 신청은 12월 31일까지 주소지 행정복지센터에서 받아요. 태장초 게시판에는 11월 9일 &#x27;2027 신입생 예비소집일 안내&#x27;가 올라와 있지만 날짜는 본문을 확인하지 못했어요.</div><div class="ask">아이랑 이야기: 학교에 가면 제일 먼저 해 보고 싶은 게 뭐야?</div><a class="more" href="https://www.hkilbo.kr/news/articleView.html?idxno=145714" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요 — 올해 일반건강검진은 12월 31일에 끝나요</div></div><div class="body">국민건강보험공단은 일반건강검진 기간이 매년 1월 1일~12월 31일이고 확진검사는 다음 해 3월 31일까지라고 안내했어요. 사무직은 2년에 1회, 비사무직은 매년 받고, 지난해 못 받았다면 공단에 신청해 올해 대상으로 추가 등록할 수 있다고 해요. 추가 신청 기한은 안내에 없으니 공단 건강검진 메뉴에서 확인해 주세요.</div><div class="ask">아이랑 이야기: 병원에 가기 전에 궁금한 걸 미리 적어 두면 어떨까?</div><a class="more" href="https://www.nhis.or.kr/nhis/healthin/wbhaca04500m01.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요 — 질병관리청이 안내한 겨울철 한파 건강수칙이에요</div></div><div class="body">질병관리청 국가건강정보포털은 실내 온도를 18~20도로 유지하고, 하루 3회 10~30분 환기하라고 안내했어요. 외출할 땐 마른 옷을 여러 겹 입고 모자·장갑·목도리를 하고, 빙판길에서는 보폭을 좁게 걷고 주머니에 손을 넣지 말라고 했어요.</div><div class="ask">아이랑 이야기: 얼음길에서는 손을 주머니에 넣고 걸으면 왜 위험할까?</div><a class="more" href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2048" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">일요일 아침이에요. 따뜻하게 입고 아이와 함께 여유로운 하루를 보내요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
