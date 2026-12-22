@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-23</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 23일 수요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 23일 수요일이에요. 오늘 수원 날씨, 성탄 연휴 나들이, 겨울방학 돌봄 소식을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/23)
+📰 경향신문에 따르면 한국음악저작권협회가 22일 이사회에서 규정 개정안을 의결했고, 내년 1월 4일부터 적용돼요.
+🏠 한국경제가 기상청 22일 오후 5시 예보를 전한 보도에 따르면 오늘(23일) 수원은 최저 2도, 최고 9도예요.
+🧸 태장초 늘봄학교 게시판에 12월 1일 &#x27;초1~2 맞춤형 프로그램 겨울방학 기간 수강신청&#x27; 안내가 게시됐어요.
+🩺 질병관리청은 어제 소식에서 심의 중이라고 했던 이 조치를 22일 확정해 23일부터 시행한다고 발표했어요.
+📈 베타뉴스에 따르면 미국 하원이 중국의 AI 반도체 접근을 제한하는 수출통제 강화 법안을 가결한 여파로 코스피가 내렸고, 외국인은 1조 1,…
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">AI를 쓴 음악도 사람이 직접 만든 부분이 있으면 저작권 등록을 할 수 있게 돼요</div></div><div class="body">경향신문에 따르면 한국음악저작권협회가 22일 이사회에서 규정 개정안을 의결했고, 내년 1월 4일부터 적용돼요. 창작자가 AI를 쓴 부분과 직접 만든 부분을 신고해야 하고, 프롬프트만 입력해 만든 곡은 등록에서 제외돼요.</div><div class="ask">아이랑 이야기: AI가 만든 노래와 사람이 만든 노래는 어떤 점이 다를 것 같아?</div><a class="more" href="https://www.khan.co.kr/article/202612222129005/" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘 수원은 아침 2도, 낮 9도예요. 경기 미세먼지는 &#x27;나쁨&#x27;이에요</div></div><div class="body">한국경제가 기상청 22일 오후 5시 예보를 전한 보도에 따르면 오늘(23일) 수원은 최저 2도, 최고 9도예요. 에어코리아는 경기를 포함한 일부 지역의 미세먼지를 &#x27;나쁨&#x27;으로 예보했고, 출근길 안개와 도로 살얼음 주의 안내도 있어요. 25일 오후부터 찬 공기가 내려온다고 하니 성탄 연휴 야외 일정은 당일 예보를 다시 확인해 주세요.</div><div class="ask">아이랑 이야기: 미세먼지가 나쁜 날엔 밖에 나갈 때 뭘 챙기면 좋을까?</div><a class="more" href="https://www.hankyung.com/article/2026122262237" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">경기도어린이박물관 25일 가족 트리 만들기는 홈페이지 사전 신청이 필요해요</div></div><div class="body">경기일보에 따르면 용인 경기도어린이박물관의 &#x27;안녕! 크리스마스&#x27;(25~27일) 중 25일 공기정화식물로 가족 트리를 만드는 프로그램은 참가비가 무료이고 홈페이지에서 사전 신청을 받아요. 취소로 빈자리가 생기면 현장에서 접수하고, 신청 시작일과 마감일은 기사에 없어요. 박물관 홈페이지에서 신청 여부부터 확인해 주세요.</div><div class="ask">아이랑 이야기: 우리 집 트리에 식물을 달면 어떤 모습일까?</div><a class="more" href="https://www.kyeonggi.com/article/20261222580112" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">25일부터 수원화성 성곽길 스탬프투어가 시작돼요, 10곳을 돌면 선착순 기념품이 있어요</div></div><div class="body">뉴스핌에 따르면 수원특례시가 25일부터 화성행궁·장안문·화홍문 등 명소 10곳을 도는 스탬프투어를 진행해요. 완주한 뒤 &#x27;수원방문의 해&#x27; 해시태그와 함께 SNS에 인증하면 모자·노리개 키링을 소진 시까지 선착순으로 줘요. 사전 신청 언급은 없고 걷는 코스라, 25일 오후부터 추워진다는 예보를 생각해 오전에 짧게 도는 게 좋아요.</div><div class="ask">아이랑 이야기: 성곽길을 걸으면서 제일 찾아보고 싶은 건 뭐야?</div><a class="more" href="https://www.newspim.com/news/view/20261221000740" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요: 태장초 늘봄 게시판에 초1~2 겨울방학 프로그램 수강신청 안내가 올라와 있어요</div></div><div class="body">태장초 늘봄학교 게시판에 12월 1일 &#x27;초1~2 맞춤형 프로그램 겨울방학 기간 수강신청&#x27; 안내가 게시됐어요. 신청 기한과 방법은 본문을 열어 보지 못해 확인하지 못했고, 게시한 지 시간이 지나 이미 마감됐을 수도 있어요. 학교 게시판이나 학교(031-204-1430)에 기한부터 확인해 주세요.</div><div class="ask">아이랑 이야기: 방학 때 학교에서 해 보고 싶은 활동이 있다면 뭐야?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5761&amp;bbsId=3590" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요: 겨울방학 틈새돌봄 신청을 받고 있어요</div></div><div class="body">식품투데이·이투데이가 전한 보건복지부 발표에 따르면 12월 14일부터 신청을 받고, 12월 말~2월에 지역아동센터와 다함께돌봄센터 2,078곳에서 방학 중 돌봄이 필요한 초등학생을 돌봐요. 거주지와 상관없이 신청할 수 있고, 정원이 넘으면 맞벌이·한부모 가정 아동이 먼저이며, 이용료는 무료 또는 주 1만 원 이내예요. 사전 신청이 원칙인데 마감일은 기사에 없어서 가까운 센터나 1522-1318에 문의해 주세요.</div><div class="ask">아이랑 이야기: 방학에 친구들이랑 같이 하면 좋은 일은 뭐가 있을까?</div><a class="more" href="https://www.foodtoday.or.kr/news/article.html?no=210497" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">질병관리청이 오늘(23일)부터 중국 신장위구르자치구를 메르스 &#x27;중점검역관리지역&#x27;으로 지정했어요</div></div><div class="body">질병관리청은 어제 소식에서 심의 중이라고 했던 이 조치를 22일 확정해 23일부터 시행한다고 발표했어요. 최근 14일 안에 그 지역에 머문 뒤 입국했다면 건강상태 신고서나 Q-CODE로 신고하고, 입국 후 14일 안에 열·기침·호흡곤란이 있으면 1339로 연락하라고 안내했어요. 국내 종합위험도는 19일 평가에서 &#x27;낮음&#x27;이었어요.</div><div class="ask">아이랑 이야기: 기침이 날 때는 어떻게 하면 다른 사람에게 덜 옮길 수 있을까?</div><a class="more" href="https://www.kdca.go.kr/bbs/kdca/42/313908/artclView.do?layout=unknown" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">어제(22일) 코스피는 2.21% 내려 5,173.41, 환율은 1,339.3원으로 4거래일 만에 올랐어요</div></div><div class="body">베타뉴스에 따르면 미국 하원이 중국의 AI 반도체 접근을 제한하는 수출통제 강화 법안을 가결한 여파로 코스피가 내렸고, 외국인은 1조 1,319억 원을 순매도했어요. 원/달러 환율은 6.9원 올라 1,339.3원에 마감했어요. 원인 설명은 매체 해석이라 큰 흐름만 참고해 주세요.</div><a class="more" href="https://www.betanews.net/article/view/beta202612220104" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">내년 4월부터 산업용 전기요금이 지역별로 달라지고, 주택용 요금 인상도 검토 중이래요</div></div><div class="body">조선일보에 따르면 기후에너지환경부가 22일 내년 4월부터 수도권에서 멀수록 산업용 전기요금을 깎는 차등요금제를 시행한다고 발표했어요. 수도권 등 다른 지역 요금은 올리지 않아 한전은 연 2조 5천억 원을 덜 받게 돼요. 정부는 보전책으로 주택용 요금 인상(내년 상반기 중 검토)을 살피고 있지만 폭은 정해지지 않았어요.</div><a class="more" href="https://www.chosun.com/economy/economy_general/2026/12/23/ZIDKTD33F5E6DAWHQ3CKRPMLXQ/" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">2027 경제정책방향에 내년 2월 가계부채 관리방안과 장기고정금리 주담대 활성화 계획이 들어 있어요</div></div><div class="body">세정일보에 따르면 정부는 내년 2월 가계부채 관리방안을, 1분기에 장기고정금리 주택담보대출 활성화 방안을 마련하겠다고 했어요. 공적주택은 내년 21만 8천 호를 공급하고, 앞서 알린 토지거래허가구역은 내년 6월 30일까지 유지하는 기조예요. 모두 계획 단계라 세부 내용이 나오면 다시 확인해 주세요.</div><a class="more" href="https://www.sejungilbo.com/news/articleView.html?idxno=61696" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">수요일 아침이에요. 성탄 연휴가 가까워졌어요. 저녁엔 아이와 올해 가장 즐거웠던 일을 하나씩 이야기해 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
