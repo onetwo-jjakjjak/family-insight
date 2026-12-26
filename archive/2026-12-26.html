@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-26</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 26일 토요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 26일 토요일이에요. 내일 눈·비 예보, 28일에 끝나는 태장초 신입생 돌봄 접수, 연말 챙길 일을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/26)
+📰 관세청은 어제(25일) 여행자 휴대품 세관신고 웹에서 AI를 활용한 해킹으로 판단되는 접근을 22일 확인해 차단했다고 밝혔어요.
+🏠 기상청은 27일 오후부터 수도권에 비나 눈이 오고 27~28일 예상 적설은 1~5cm라고 예보했어요.
+🧸 태장초 공지에 따르면 2027학년도 초등돌봄교실 신입생 접수는 12월 28일에 끝나고, 예비소집일 장소와 같은 곳에서 현장 접수해요.
+🩺 질병관리청은 12월 1일~22일 신고된 한랭질환자가 66명이고, 이 가운데 65세 이상이 57.6%라고 발표했어요.
+📈 수도권·규제지역 아파트를 가진 1주택자가 그 집을 세놓고 부부 모두 살아 본 적이 없으면, 예외를 빼고는 전세대출 신규와 만기 연장이 원칙…
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">여행자 세관신고 웹에서 약 86만 명의 정보가 유출된 것으로 추정돼요</div></div><div class="body">관세청은 어제(25일) 여행자 휴대품 세관신고 웹에서 AI를 활용한 해킹으로 판단되는 접근을 22일 확인해 차단했다고 밝혔어요. 성명, 생년월일, 여권번호 앞 3자리, 일부 신고 내역 등이 유출된 것으로 추정되고, 정확한 규모와 경위는 파악 중이에요. 이 웹으로 세관신고를 한 적이 있다면 관세청을 사칭한 연락을 조심해 주세요.</div><a class="more" href="https://view.asiae.co.kr/article/2026122514591631231" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">경주시는 AI 비서가 민원전화를 걸면 사람이 직접 전화해 달라고 안내한대요</div></div><div class="body">연합뉴스에 따르면 경주시는 &#x27;AI 비서 민원전화 응대 기준&#x27;을 전 부서에 적용한다고 밝혔어요. 개인정보와 개별 민원 정보는 본인이나 정당한 대리권이 확인된 사람에게만 알려 주고, 장애 등으로 의사소통 보조기술을 쓰는 전화는 적용 대상이 아니에요. 한 매체 보도라서 큰 흐름만 참고해 주세요.</div><div class="ask">아이랑 이야기: AI가 대신 해 줘도 되는 일과 내가 직접 해야 하는 일은 뭐가 있을까?</div><a class="more" href="https://www.yna.co.kr/view/AKR20261224120400053" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">내일(27일) 오후부터 수도권에 비나 눈, 28일 아침 빙판길을 조심하세요</div></div><div class="body">기상청은 27일 오후부터 수도권에 비나 눈이 오고 27~28일 예상 적설은 1~5cm라고 예보했어요. 비나 눈은 중부지방 곳에 따라 28일 아침까지 이어질 수 있고, 29일은 전국이 대체로 맑겠어요. 내일 오후 야외 일정은 실내로 바꾸고, 28일 아침 길은 여유 있게 나서 주세요.</div><div class="ask">아이랑 이야기: 눈길에서 넘어지지 않으려면 어떻게 걸어야 할까?</div><a class="more" href="https://www.weather.go.kr/w/forecast/overall/short-term.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">경기도어린이박물관 소원 적기 행사는 내일(27일)까지예요</div></div><div class="body">용인 경기도어린이박물관 정문 크리스마스트리 포토존에 소원을 적어 붙이면 포춘쿠키를 주는 행사가 27일까지 열리고 참가비는 없어요. 가까운 경기도박물관의 작품전 &#x27;우리들의 크리스마스&#x27;도 27일까지이며 오전 10시~오후 5시에 볼 수 있어요. 박물관 공식 안내는 확인하지 못했으니 내일 눈·비 예보와 함께 운영 여부를 확인하고 출발해 주세요.</div><div class="ask">아이랑 이야기: 트리에 소원을 하나 단다면 뭐라고 적고 싶어?</div><a class="more" href="https://weekly.hankooki.com/news/articleView.html?idxno=7199777" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요: 태장초 2027 신입생 돌봄교실 접수는 12월 28일까지예요</div></div><div class="body">태장초 공지에 따르면 2027학년도 초등돌봄교실 신입생 접수는 12월 28일에 끝나고, 예비소집일 장소와 같은 곳에서 현장 접수해요. 2027년 입학하는 가정이고 돌봄이 필요하다면 접수 장소를 학교에 먼저 확인해 주세요. 입학을 미루려는 경우라면 12월 31일까지 아이와 함께 주민센터를 방문해 신청해야 해요.</div><div class="ask">아이랑 이야기: 학교에 가면 스스로 해 보고 싶은 일은 뭐야?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttInfo.do?mi=5574&amp;clasHmpgId=&amp;bbsId=3467&amp;nttSn=601574" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요: 태장초 2026학년도 종업식은 12월 31일(목)이에요</div></div><div class="body">돌봄이 필요하면 정부24 &#x27;온동네 돌봄&#x27;에서 학교돌봄, 지역아동센터, 다함께돌봄센터 등을 한곳에서 찾아볼 수 있어요. 학교돌봄은 학교의 기존 접수 기간에 신청해야 하니, 태장초 겨울방학 일정과 접수 기한을 학교에 확인해 주세요.</div><div class="ask">아이랑 이야기: 이번 겨울방학에 꼭 해 보고 싶은 일 하나는 뭐야?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/ps/schdul/selectSchdulMainList.do?mi=5588" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요: 아동수당 대상이 2027년에는 10세 미만까지 넓어져요</div></div><div class="body">보건복지부에 따르면 아동수당법 개정으로 지급 연령이 올해 9세 미만에서 2027년 10세 미만으로 높아지고, 이후에도 해마다 1세씩 올라가요. 우리 아이들이 받을 수 있는지는 출생연월 기준으로 확인해 주세요.</div><a class="more" href="https://www.mohw.go.kr/board.es?mid=a10503010100&amp;bid=0027&amp;act=view&amp;list_no=1490257&amp;tag=&amp;nPage=1" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요: 이번 겨울 한랭질환자 66명이 신고됐다고 질병관리청이 발표했어요</div></div><div class="body">질병관리청은 12월 1일~22일 신고된 한랭질환자가 66명이고, 이 가운데 65세 이상이 57.6%라고 발표했어요. 추운 날은 외출을 줄이고 실내에서도 보온하며, 어르신 가족의 안부를 살펴 주세요.</div><div class="ask">아이랑 이야기: 집 안에서도 몸을 따뜻하게 하려면 무엇을 하면 좋을까?</div><a class="more" href="https://www.kdca.go.kr/bbs/kdca/42/313940/artclView.do?layout=unknown" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">연말 해외여행을 간다면 뎅기열 모기를 조심하라고 질병관리청이 안내했어요</div></div><div class="body">질병관리청은 올해 해외에서 감염돼 들어온 뎅기열 환자가 12월 19일 기준 148명으로 1년 전보다 34.5% 늘었다고 밝혔어요. 여행 중에는 밝은색 긴팔·긴바지를 입고 모기 기피제를 3~4시간 간격으로 쓰라고 안내했어요. 귀국 후 2주 안에 열, 두통, 근육통이 있으면 의료기관에 가서 다녀온 나라를 알리라고 해요.</div><a class="more" href="https://www.kdca.go.kr/bbs/kdca/42/313939/artclView.do?layout=unknown" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">1월 1일부터 1주택자 전세대출 보증이 까다로워져요</div></div><div class="body">수도권·규제지역 아파트를 가진 1주택자가 그 집을 세놓고 부부 모두 살아 본 적이 없으면, 예외를 빼고는 전세대출 신규와 만기 연장이 원칙적으로 제한돼요. 1주택자의 전세대출 보증비율도 수도권·규제지역은 80%에서 70%로, 그 외 지역은 90%에서 80%로 낮아지고 무주택자는 그대로예요. 해당된다면 만기 전에 은행에 적용 기준을 확인해 주세요.</div><a class="more" href="https://www.korea.kr/news/policyNewsView.do?newsId=148970396" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">올해 배당을 챙기려면 12월 31일 기준 종목은 28일까지 사야 해요</div></div><div class="body">국내 증시는 30일에 올해 거래를 마치고 31일은 쉬며, 12월 31일이 배당기준일인 12월 결산법인은 28일까지 사야 배당받을 권리가 생겨요. 회사마다 배당기준일이 다를 수 있으니 가진 종목의 공시를 먼저 확인해 주세요.</div><a class="more" href="https://www.newsway.co.kr/news/view?ud=2026122216445966641" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">토요일 아침이에요. 따뜻하게 지내면서, 저녁엔 아이와 올해 가장 많이 웃었던 날을 하나씩 떠올려 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
