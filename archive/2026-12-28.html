@@ -1,0 +1,75 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-28</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 28일 월요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 28일 월요일이에요. 아침 눈길, 태장초 신입생 안내, 새해에 달라지는 생활 제도를 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/28)
+📰 아시아경제가 전한 과학기술정보통신부 발표에 따르면 KT는 31일부터 대화로 열차 조회·예매·결제를 제공할 예정이에요.
+🏠 기상청은 오늘 아침 6~9시까지 중부지방 곳에 따라 눈이 오고, 경기(북동부 제외) 예상 적설은 1~3cm라고 예보했어요.
+🧸 태장초는 12월 22일 2027학년도 신입생 대상 초1~2 맞춤형프로그램 1학기 수강생 모집 안내를 올렸어요.
+📈 한국은행은 어제(27일) 내년 통화정책 방향을 내면서 물가가 상당 기간 목표 2%를 웃돌 것으로 전망했어요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">KT는 31일부터 &#x27;모두의 AI&#x27;에서 대화로 열차 예매를 제공할 예정이에요</div></div><div class="body">아시아경제가 전한 과학기술정보통신부 발표에 따르면 KT는 31일부터 대화로 열차 조회·예매·결제를 제공할 예정이에요. SK텔레콤은 전화 처리 용량을 4배로 늘릴 계획이고, 서비스를 만든 3개 컨소시엄은 일부 답변 오류를 바로잡았다고 해요. 아직은 AI 답을 한 번 더 확인하고 쓰는 게 좋아요.</div><div class="ask">아이랑 이야기: AI가 틀린 답을 말하면 어떻게 알아챌 수 있을까?</div><a class="more" href="https://view.asiae.co.kr/article/2026122719281825294" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">서울 자치구들이 AI 대리전화 응대를 제한하고, 행안부도 지침을 협의 중이에요</div></div><div class="body">경향신문에 따르면 서울 동대문구는 오늘부터 AI 대리전화로 확인되거나 의심되면 본인과 연결할 수 있는지 묻고, 안 되면 통화를 끝내요. 장애인의 의사소통 보조기술은 예외예요. 행정안전부는 임시 대응지침을 마련하려고 관계부처와 협의 중이라고 해요.</div><a class="more" href="https://www.khan.co.kr/article/202612272009005" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘 아침 출근길과 등원길은 눈·빙판을 조심하세요</div></div><div class="body">기상청은 오늘 아침 6~9시까지 중부지방 곳에 따라 눈이 오고, 경기(북동부 제외) 예상 적설은 1~3cm라고 예보했어요. 수원시는 어젯밤 영통구 등 4개 구에 대설 안전안내 문자를 보냈어요. 내일(29일)은 대체로 맑지만 31일 오전부터는 비나 눈 예보가 있어, 그날 바깥 일정은 예보를 다시 확인해 주세요.</div><div class="ask">아이랑 이야기: 미끄러운 길에서는 손과 발을 어떻게 하고 걸어야 안전할까?</div><a class="more" href="https://www.weather.go.kr/w/forecast/overall/short-term.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">경기도가 새해에 긴급돌봄과 부동산 AI 권리분석을 넓힐 예정이에요</div></div><div class="body">보도에 따르면 &#x27;언제나 어린이집&#x27;은 16곳에서 20곳으로 늘고 화성에는 24시간 운영 시설이 추가될 예정이지만, 문 여는 시기는 아직 나오지 않았어요. 대상은 생후 6개월 이상, 7세 이하 취학 전 아이예요. 전세 계약에 쓰던 무료 AI 권리분석은 월세·매매까지 확대한다고 해요.</div><a class="more" href="https://www.etnews.com/20261228000004" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">지금 챙기면 좋아요: 태장초 2027 신입생 맞춤형프로그램 모집 안내가 있어요</div></div><div class="body">태장초는 12월 22일 2027학년도 신입생 대상 초1~2 맞춤형프로그램 1학기 수강생 모집 안내를 올렸어요. 모집 기간과 수강료는 게시글 본문에서 확인되지 않았어요. 2027년에 태장초에 입학하는 가정이라면 첨부 안내문을 열어 신청 기한을 먼저 확인해 주세요.</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttInfo.do?mi=5574&amp;bbsId=3467&amp;nttSn=609525" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">한국은행은 물가가 한동안 목표보다 높을 것으로 봤어요</div></div><div class="body">한국은행은 어제(27일) 내년 통화정책 방향을 내면서 물가가 상당 기간 목표 2%를 웃돌 것으로 전망했어요. 기준금리를 올리겠다는 표현은 넣지 않았고, 물가·성장·금융안정 등을 함께 보고 정하겠다고 했어요. 수도권 집값과 가계빚도 살펴볼 요인으로 꼽았어요.</div><a class="more" href="https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068190&amp;menuNo=200690" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">이재명 대통령이 집값이 급히 내려도 바로 개입하지 않겠다고 밝혔어요</div></div><div class="body">이 대통령은 어제(27일) X에서 서울 집값이 경착륙해도 실질가치 이하로 떨어질 때까지는 정부가 시장에 개입하지 않겠다고 썼어요. 중산층용 공적임대주택 등을 대량 공급하겠다는 방향도 함께 밝혔어요. 발언 단계라서 구체적인 시행 내용은 따로 지켜봐야 해요.</div><a class="more" href="https://www.donga.com/news/Politics/article/all/20261227/135272959/1" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">제조기업 10곳 중 7곳은 내년에 수비·비상경영을 하겠다고 해요</div></div><div class="body">대한상공회의소 조사를 전한 보도에 따르면 제조기업 2,393곳 중 62.4%가 수비 경영, 9.9%가 비상 경영을 택했어요. 내년 1분기 체감경기 전망은 79로 더 낮아졌지만 반도체는 151로 높게 나왔어요.</div><a class="more" href="https://www.chosun.com/economy/industry-company/2026/12/28/RALA6TKOUJFSXAGCTDODIBFGK4/" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">올해 마지막 월요일 아침이에요. 눈길은 천천히 걷고, 저녁엔 아이와 오늘 본 눈 이야기를 나눠 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
