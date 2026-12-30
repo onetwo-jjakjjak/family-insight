@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2026-12-31</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2026년 12월 31일 목요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2026년 12월 31일 목요일, 올해 마지막 날 아침이에요. 오늘 밤 날씨와 화성행궁 행사, 새해부터 달라지는 것을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (12/31)
+📰 관계부처가 어제(30일) 긴급 지침을 마련했고, 2027년 1월 초까지 배포해 시행하기로 했어요.
+🏠 기상청은 오늘 경기(북동부 제외)에 눈이 1~5cm 쌓일 수 있고, 1월 1일 아침 경기 내륙은 영하 15도 안팎이 될 것으로 내다봤어요.
+🧸 성평등가족부는 6~12세의 지원 비율을 5~10%포인트 올려 미취학 아동과 같은 수준으로 맞춘다고 발표했어요.
+🩺 간장, 물엿·올리고당 같은 당류, 콩기름 같은 식용유는 GMO 원료를 썼다면 최종 제품에 성분이 남지 않아도 표시해야 해요.
+📈 마지막 거래일인 어제(30일) 코스피는 1.16% 내렸지만, 연간 상승률은 한국거래소 집계로 G20 대표지수 중 1위였어요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">AI 비서가 공공기관에 같은 전화를 반복하면 상담을 끝낼 수 있게 돼요</div></div><div class="body">관계부처가 어제(30일) 긴급 지침을 마련했고, 2027년 1월 초까지 배포해 시행하기로 했어요. 같은 사람의 AI 비서가 같은 내용으로 3회 이상 전화하면 기존 처리 결과를 안내하고, 요청이 계속되면 미리 알린 뒤 통화를 끝낼 수 있어요. 재난·안전사고·감염병 같은 긴급 신고는 먼저 받아요.</div><div class="ask">아이랑 이야기: AI에게 심부름을 맡길 때, 꼭 지키라고 말해 줄 예절은 뭘까?</div><a class="more" href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796081" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘 눈 예보가 있고, 새해 첫날 아침은 영하 15도 안팎으로 춥대요</div></div><div class="body">기상청은 오늘 경기(북동부 제외)에 눈이 1~5cm 쌓일 수 있고, 1월 1일 아침 경기 내륙은 영하 15도 안팎이 될 것으로 내다봤어요. 화성에는 오늘 저녁 6시~밤 12시 강풍 예비특보(특보 가능성을 미리 알리는 것)가 나왔어요. 수원만 따로 본 값은 아니니 나가기 전에 동네예보를 확인해 주세요.</div><a class="more" href="https://www.weather.go.kr/w/forecast/overall/short-term.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘 밤 화성행궁에서 음악회와 타종, 내일 아침엔 해맞이가 열려요</div></div><div class="body">행궁광장 음악회는 오늘 밤 10시 30분부터, 여민각 타종은 밤 11시 40분부터이고, 해맞이는 1월 1일 오전 7~8시 수원화성 동장대(연무대)에서 해요. 오늘 밤 11시 30분~0시 30분에는 장안문·화서문·창룡문·팔달문에서 행궁 방면 도로를 통제하고, 주변 버스정류장을 임시로 닫아 노선이 돌아가요. 해맞이에 차로 간다면 연무대 공영주차장을 안내하고 있어요.</div><div class="ask">아이랑 이야기: 새해 종소리를 들으며 어떤 소원을 빌고 싶어?</div><a class="more" href="https://www.suwon.go.kr/web/board/BD_board.view.do?bbsCd=1042&amp;seq=20261224135335177" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">내일(1월 1일)부터 수원 생활쓰레기 수거구역이 바뀌어요</div></div><div class="body">수원시는 생활폐기물 수집·운반 대행업체가 바뀌면서 새 수거구역을 안내했어요. 우리 동네 담당 업체는 공지의 첨부파일에서 확인할 수 있고, 문의 전화는 031-5191-2249예요.</div><a class="more" href="https://www.suwon.go.kr/web/board/BD_board.view.do?seq=20261229183945335&amp;bbsCd=1042" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">2027년부터 6~12세 아이돌봄 정부지원 비율이 올라가요</div></div><div class="body">성평등가족부는 6~12세의 지원 비율을 5~10%포인트 올려 미취학 아동과 같은 수준으로 맞춘다고 발표했어요. 소득을 판단하는 방식이 건강보험료에서 소득·재산 조사로 바뀌고, 시간당 기본 이용요금도 12,790원에서 13,430원으로 올라요. 아이돌봄을 쓸 계획이라면 우리 집 지원 구간을 다시 확인해 보세요.</div><a class="more" href="https://www.mogef.go.kr/nw/rpd/nw_rpd_s001d.do?mid=news405&amp;bbtSn=711629" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">수원 도서관 겨울방학 특강, 1월 5일부터 접수하는 것들이 있어요</div></div><div class="body">초1~2 대상 선경도서관 &#x27;엉뚱한 질문? 신기한 과학!&#x27;은 1월 5~15일, 창룡도서관 &#x27;너도 소중해! 나도 소중해!&#x27;는 1월 5~21일에 접수해요. 유아 6~7세는 바른샘도서관 &#x27;English Picture Books&amp;Creative Crafts(1반)&#x27;가 1월 5~15일 접수예요. 신청 자격과 정원은 통합예약시스템의 상세 페이지에서 확인해 주세요.</div><div class="ask">아이랑 이야기: 방학에 도서관에서 배워 보고 싶은 건 뭐야?</div><a class="more" href="https://www.suwonlib.go.kr/reserve/index.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">식약처가 오늘부터 GMO(유전자변형) 완전표시제를 시행한다고 발표했어요</div></div><div class="body">간장, 물엿·올리고당 같은 당류, 콩기름 같은 식용유는 GMO 원료를 썼다면 최종 제품에 성분이 남지 않아도 표시해야 해요. 오늘부터 만들거나 수입(선적)하는 제품에 적용돼요. 그 전 제품은 계속 팔 수 있어서, 당분간 표시 없는 제품이 섞여 있을 수 있어요.</div><a class="more" href="https://www.mfds.go.kr/brd/m_99/view.do?seq=50639" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">식약처가 AI로 만든 영상 광고 365건을 적발했다고 발표했어요</div></div><div class="body">허위·과장 광고가 348건, AI로 만든 가짜 의사 같은 전문가가 추천하는 광고가 17건이었어요. 화장품이 165건, 식품이 118건으로 많았고, 식약처는 접속 차단을 요청했어요.</div><div class="ask">아이랑 이야기: 영상 속 사람이 진짜인지 어떻게 알 수 있을까?</div><a class="more" href="https://www.mfds.go.kr/brd/m_99/view.do?seq=50640" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">올해 코스피는 22.87% 올라 5,177.80으로 마감했어요</div></div><div class="body">마지막 거래일인 어제(30일) 코스피는 1.16% 내렸지만, 연간 상승률은 한국거래소 집계로 G20 대표지수 중 1위였어요. 코스닥은 올해 15.81% 내렸어요.</div><a class="more" href="https://www.mt.co.kr/stock/2026/12/31/2026123019512345062" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">2027년에 국민연금 보험료율이 9.5%에서 10%로 올라요</div></div><div class="body">1월부터 18세(2009년생) 청년에게는 첫 국민연금 보험료 1개월분을 지원해요. 저소득 지역가입자 보험료 지원 대상도 기준소득월액 80만원 미만에서 100만원 미만으로 넓어져요.</div><a class="more" href="https://www.mohw.go.kr/board.es?mid=a10503010100&amp;bid=0027&amp;act=view&amp;list_no=1493389" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">기술사·기능장·기능사 필기 접수 시작까지 5일 남았어요</div></div><div class="body">2027년 첫 필기 원서접수는 1월 5일(화) 오전 10시부터 8일(금) 오후 6시까지예요. 시험 날짜는 종목 등급마다 다르니 시행계획에서 확인해 주세요.</div><a class="more" href="https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">정보처리기사 등 기사 필기 접수는 1월 18~21일이에요</div></div><div class="body">2027년 제1회 기사 필기시험은 2월 12일부터 3월 2일까지이고, 합격 예정자 발표는 3월 10일이에요. 실기 원서접수는 3월 22~25일이에요.</div><a class="more" href="https://www.moel.go.kr/common/downloadFile.do?file_seq=20261202705&amp;bbs_seq=20261100752&amp;bbs_id=9&amp;file_ext=pdf" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">올 한 해도 정말 애쓰셨어요. 오늘은 아이들과 서로 고마웠던 일을 하나씩 말해 보며 따뜻하게 마무리해요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
