@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2027-01-01</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2027년 1월 1일 금요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2027년 1월 1일 금요일, 새해 복 많이 받으세요. 오늘 아침 해맞이가 취소됐으니 이 소식부터 확인해 주세요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (1/1)
+📰 수원시는 어제(31일) 강한 한파가 예상돼 &#x27;2027 새해 해맞이 행사&#x27;를 취소한다고 공지했어요.
+🏠 기상청이 오늘 새벽 4시 30분에 낸 특보를 보면 새벽 5시 이후 경기도 전역에 한파주의보가, 화성 등에는 강풍주의보가 발효돼요(수원·용인…
+🧸 지금의 4~5세에 3세가 더해지고, 사립유치원 유아교육비를 월 11만원 추가 지원한다는 내용도 보도됐어요.
+🩺 질병관리청은 실내온도 18~20℃, 습도 40~50%를 유지하라고 안내하고 있어요.
+📈 월세 사는 집이라면, 총급여 8,000만원 이하 무주택자의 공제 대상 한도가 연 1,000만원에서 1,400만원으로 커져요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">오늘 아침 수원 해맞이 행사는 한파로 취소됐어요</div></div><div class="body">수원시는 어제(31일) 강한 한파가 예상돼 &#x27;2027 새해 해맞이 행사&#x27;를 취소한다고 공지했어요. 어제 안내해 드린 오늘 오전 7~8시 수원화성 동장대(연무대) 해맞이가 열리지 않으니 헛걸음하지 마세요. 문의는 031-5191-3043이에요.</div><div class="ask">아이랑 이야기: 해맞이 대신 집에서 새해 소원을 말한다면, 어떤 소원을 말하고 싶어?</div><a class="more" href="https://www.suwon.go.kr/web/board/BD_board.view.do?bbsCd=1042&amp;seq=20261231094015182" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">정부24 앱 &#x27;내 지갑&#x27;에서 60종을 모아 볼 수 있대요</div></div><div class="body">오늘부터 신분·자격·생활혜택 등 60종을 조회할 수 있는 것으로 알려졌어요. 공공시설 예약 조회와 증명서 신청 연결도 추가된다고 해요.</div><a class="more" href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796240" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘은 경기도에 한파주의보, 주말에는 눈 예보가 있어요</div></div><div class="body">기상청이 오늘 새벽 4시 30분에 낸 특보를 보면 새벽 5시 이후 경기도 전역에 한파주의보가, 화성 등에는 강풍주의보가 발효돼요(수원·용인은 강풍 대상에서 빠졌어요). 내일(2일) 새벽에는 경기 남서부에 눈 1~3cm, 일요일(3일) 밤부터 4일 새벽까지도 눈 예보가 있어요. 동탄으로 가거나 주말에 외출한다면 나가기 전에 동네예보를 확인해 주세요.</div><a class="more" href="https://www.weather.go.kr/w/special-report/overall.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">지금 챙기면 좋아요: 수원광교박물관이 오늘부터 무료예요</div></div><div class="body">오늘도 문을 열고 관람시간은 오전 9시~오후 6시(입장 마감 5시), 월요일은 쉬어요. 가족 대상 &#x27;반짝! 겨울방학 전시해설&#x27;(1월 23·30일)은 1월 5일(화) 오전 10시부터 선착순으로 신청받아요. 어린이체험실은 1월 18일까지 운영하지 않으니 참고해 주세요.</div><div class="ask">아이랑 이야기: 박물관에서 아주 오래된 물건을 본다면 무엇이 가장 궁금할까?</div><a class="more" href="https://smuseum.suwon.go.kr/gg/board/read?boardManagementNo=86&amp;boardNo=2876&amp;menuLevel=2&amp;menuNo=133" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">수원발 KTX는 올해 2~3월 개통이 목표예요</div></div><div class="body">2~3월 중 수원역 출발 부산행 KTX가 더 다니고 광주·목포행이 새로 생길 예정이에요. 4~5월부터는 화성 어천역에서도 KTX를 탈 수 있다고 해요. 아직 목표 일정이고 시각표가 없으니, 여행 계획은 확정 안내를 보고 세워 주세요.</div><a class="more" href="https://www.kmib.co.kr/article/20261231501678" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">3월부터 유아 무상교육·보육 대상이 3~5세로 넓어진대요</div></div><div class="body">지금의 4~5세에 3세가 더해지고, 사립유치원 유아교육비를 월 11만원 추가 지원한다는 내용도 보도됐어요. 우리 아이에게 어떻게 적용되는지는 유치원 안내로 확인해 주세요.</div><a class="more" href="https://www.seoul.co.kr/news/economy/2027/01/01/20270101015001" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">6월 10일부터 연차를 반나절씩 쓸 수 있게 된대요</div></div><div class="body">근로자가 청구하면 연 5일 범위에서 연차를 반일 단위로 나눠 쓸 수 있다고 해요. 5인 미만 사업장은 제외된다는 보도도 있으니, 회사에 적용 여부와 신청 방법을 확인해 두세요.</div><a class="more" href="https://www.seoul.co.kr/news/economy/2027/01/01/20270101015001" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요: 질병관리청의 한파 때 집 안 수칙</div></div><div class="body">질병관리청은 실내온도 18~20℃, 습도 40~50%를 유지하라고 안내하고 있어요. 환기는 2~3시간 간격으로 하루 세 번, 10~30분씩 하고 외출 전에는 체감온도를 확인하라고 해요. 노인과 영유아는 체온과 실내온도를 자주 살펴 달라고 해요.</div><a class="more" href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2048" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">질병관리청이 비누로 30초 이상 손 씻기를 당부했어요</div></div><div class="body">질병관리청은 성인을 관찰한 조사에서 화장실 이용 후 비누로 손을 씻은 비율이 47.1%, 그중 30초 이상 씻은 비율이 11.8%였다고 발표했어요. 화장실에 다녀온 뒤, 음식 준비와 식사 전, 외출 후에는 흐르는 물과 비누로 30초 이상 씻어 달라고 해요.</div><div class="ask">아이랑 이야기: 30초 동안 손을 씻으면서 부를 노래를 하나 골라 볼까?</div><a class="more" href="https://www.kdca.go.kr/bbs/kdca/42/314008/artclView.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">올해 내는 월세부터 세액공제 대상 한도가 1,400만원으로 늘어요</div></div><div class="body">월세 사는 집이라면, 총급여 8,000만원 이하 무주택자의 공제 대상 한도가 연 1,000만원에서 1,400만원으로 커져요. 최대 공제액 238만원은 공제율 17%를 적용받는 경우예요. 이번 연말정산(2026년분)에는 종전 한도가 적용돼요.</div><a class="more" href="https://www.newspim.com/news/view/20261230001152" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">휘발유 가격 상한이 오늘부터 풀렸어요</div></div><div class="body">정부는 오늘 0시부터 휘발유 최고가격(정유사 공급가 상한)을 해제했고, 경유와 등유는 그대로 유지해요. 산업부는 휘발유 판매가격이 약 20원 내려갈 것으로 보면서, 주유소 반영에는 2~3주가 걸릴 것으로 전망했어요.</div><a class="more" href="https://www.yna.co.kr/view/AKR20261231135451003" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">사회복지사 1급 빈자리 접수 D-6, 변리사 1차 접수 D-10</div></div><div class="body">제25회 사회복지사 1급 필기 빈자리 접수는 1월 7~8일이고, 필기시험은 1월 16일이에요. 제64회 변리사 1차 원서접수는 1월 11~15일이에요.</div><a class="more" href="https://www.q-net.or.kr/crf021.do?gSite=Q&amp;id=crf02103&amp;schGb=list&amp;schMonth=20270101" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">새해 첫날은 따뜻하게 지내며 서로에게 덕담 한마디씩 건네 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
