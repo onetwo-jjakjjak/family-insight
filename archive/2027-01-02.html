@@ -1,0 +1,76 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 가족 브리핑 · 2027-01-02</title>
+<style>
+  :root{--bg:#EDF0F4;--card:#FFFFFF;--ink:#1F2933;--muted:#737B86;--line:#E7EAEF;--accent:#E0922F;--accent-soft:#FFF6E9;--c-talk:#F2994A;--c-kid:#7C5CFF;--c-money:#2E9E6B;--c-home:#3B82C4;--c-news:#5B6470;--c-health:#E36464;--c-life:#3FB6C0;--c-cert:#4C6EF5;--radius:18px;--shadow:0 1px 2px rgba(31,41,51,.04),0 6px 16px rgba(31,41,51,.06);}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:0 0 40px;}
+  .wrap{max-width:480px;margin:0 auto;}
+  header{background:radial-gradient(120% 90% at 80% -10%,#FFD27A 0%,#F4A845 38%,#E0922F 72%,#C97A1E 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 22px 30px;border-radius:0 0 26px 26px;box-shadow:0 8px 22px rgba(224,146,47,.28);}
+  .date{font-size:13.5px;font-weight:600;opacity:.92;}
+  .hello{font-size:23px;font-weight:800;margin-top:6px;line-height:1.32;letter-spacing:-.3px;}
+  .weather{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;}
+  .copy{margin:16px 14px 0;background:var(--accent-soft);border:1.5px solid #F1D9AF;border-radius:var(--radius);padding:16px 16px 14px;}
+  .copy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;}
+  .copy-head span{font-size:14px;font-weight:800;color:#A66514;}
+  .copy-btn{border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer;}
+  .copy-btn:active{transform:scale(.96);}
+  .copy-body{font-size:14.5px;line-height:1.62;color:#5A4527;white-space:pre-line;}
+  .stack{padding:0 14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .head{display:flex;align-items:center;gap:11px;margin-bottom:8px;}
+  .chip{width:34px;height:34px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .title{font-size:16.5px;font-weight:800;letter-spacing:-.3px;}
+  .body{font-size:15.5px;color:#36404B;}
+  .body b{color:var(--ink);font-weight:700;}
+  .ask{margin-top:9px;font-size:14.5px;color:#5A4527;background:#FFFBF3;border-left:3px solid var(--c-talk);padding:8px 11px;border-radius:0 9px 9px 0;}
+  .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid #F1D9AF;padding:8px 14px;border-radius:999px;min-height:38px;}
+  .more:active{opacity:.6;}
+  footer{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;margin-top:22px;padding:0 24px;}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1F2933;color:#fff;font-size:13.5px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none;}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+.onemore{margin:18px 14px 0;background:var(--card);border:1px solid var(--line);
+border-radius:var(--radius);padding:15px 16px;font-size:14.5px;color:var(--muted);
+box-shadow:var(--shadow);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(12px);
+background:rgba(31,41,51,.94);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;
+opacity:0;pointer-events:none;transition:.22s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="date">2027년 1월 2일 토요일</div>
+  <div class="hello">좋은 아침이에요 ☀️<br>오늘의 우리 가족 이야기</div>
+  <div class="weather">2027년 1월 2일 토요일이에요. 주말 날씨와 밤에 여는 약국, 다음 주에 챙길 일을 짧게 모았어요.</div>
+</header>
+<div class="copy">
+  <div class="copy-head"><span>📋 오늘의 한입 (복사해서 보내기)</span>
+  <button class="copy-btn" onclick="copyCard()">복사</button></div>
+  <div class="copy-body" id="cardText">☀️ 우리 가족 모닝 브리핑 (1/2)
+📰 이재명 대통령은 어제(1일) 신년사에서 성장의 혜택이 한쪽에 쏠리는 것을 줄이는 데 힘을 모으겠다고 밝혔어요.
+🏠 기상청은 오늘 새벽 특보 현황에서 경기도를 한파주의보 지역에 넣었어요.
+🧸 태장초는 12월 31일 &#x27;제동장치 부착 의무화 관련 교육자료&#x27; 가정통신문을 올렸어요.
+🩺 국민건강보험공단은 올해부터 일반건강검진의 흉부 X선 대상을 20세 이상에서 50세 이상으로 조정한다고 안내했어요.
+📈 보도에 따르면 올해부터 300세대 이상 공동주택과, 150세대 이상 승강기·중앙난방 공동주택이 대상이에요.
+👉 자세히 보기: https://onetwo-jjakjjak.github.io/family-insight/</div>
+</div>
+<div class="stack"><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">대통령 신년사, 양극화를 줄이고 &#x27;AI 기본 사회&#x27;를 만들겠다고 했어요</div></div><div class="body">이재명 대통령은 어제(1일) 신년사에서 성장의 혜택이 한쪽에 쏠리는 것을 줄이는 데 힘을 모으겠다고 밝혔어요. 주거·일자리·서민금융 민생 과제와 &#x27;모두의 AI&#x27; 확대도 내놨어요.</div><div class="ask">아이랑 이야기: AI를 누구나 쓸 수 있게 된다면 무엇을 물어보고 싶어?</div><a class="more" href="https://www.yna.co.kr/view/AKR20261231130100001" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#ECEEF1;color:var(--c-news)">📰</div><div class="title">지난해 우리나라 수출이 1조 1,931억 달러였어요</div></div><div class="body">산업통상부는 2026년 수출이 전년보다 68.2% 늘었고, 반도체가 전체의 약 45%였다고 발표했어요. 아직 잠정치이고, 수출 순위 세계 4위는 전망이에요.</div><div class="ask">아이랑 이야기: 우리나라에서 만들어 다른 나라에 파는 물건에는 뭐가 있을까?</div><a class="more" href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">오늘 수원은 영하 11도~영하 3도 예보, 내일(3일) 밤엔 눈 소식도 있어요</div></div><div class="body">기상청은 오늘 새벽 특보 현황에서 경기도를 한파주의보 지역에 넣었어요. 수원의 영하 11도~영하 3도 예보는 한 매체 보도에서 확인한 값이에요. 내일 밤부터 4일 새벽까지는 중부지방에 눈 예보가 있으니 외출 전에 동네예보를 다시 확인해 주세요.</div><div class="ask">아이랑 이야기: 아주 추운 날 밖에 나갈 때 꼭 챙길 것 세 가지를 골라 볼까?</div><a class="more" href="https://www.weather.go.kr/w/special-report/overall.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">영통구 유약국은 올해 매일 새벽 1시까지 열어요</div></div><div class="body">수원시가 지정한 공공심야약국으로, 2027년 12월 31일까지 연중무휴 밤 10시~새벽 1시에 운영해요. 위치는 영통구 덕영대로1483번길 14, 1층이고 전화는 031-205-9287이에요. 밤에 약이 필요할 때를 위해 번호를 저장해 두세요.</div><a class="more" href="https://www.suwon.go.kr/web/board/BD_board.view.do?bbsCd=1043&amp;seq=20261231094417982" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E4EFF9;color:var(--c-home)">🏠</div><div class="title">지금 챙기면 좋아요: 추운 날엔 수원시립미술관 전시도 있어요</div></div><div class="body">소장품전 《블랑 블랙 파노라마》는 3월 1일까지, 《이영일》과 《돌봄 연습》은 3월 7일까지 열려요. 요금과 운영시간, 아이와 할 수 있는 체험은 가기 전에 확인해 주세요.</div><div class="ask">아이랑 이야기: 그림에 하얀색과 검은색만 쓸 수 있다면 무엇을 그리고 싶어?</div><a class="more" href="https://www.suwon.go.kr/culture/ingCultureList.do" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#EFEBFF;color:var(--c-kid)">🧸</div><div class="title">1월 8일부터 브레이크 없는 자전거는 자전거도로에서 과태료 4만원이래요</div></div><div class="body">태장초는 12월 31일 &#x27;제동장치 부착 의무화 관련 교육자료&#x27; 가정통신문을 올렸어요. 보도에 따르면 1월 8일부터 앞·뒷바퀴에 브레이크가 없거나 안전요건에 맞지 않는 자전거로 자전거도로를 달리면 과태료가 부과돼요. 가정통신문 본문은 확인하지 못했으니 열어 보고, 아이 자전거의 브레이크도 살펴 주세요.</div><div class="ask">아이랑 이야기: 자전거를 타다가 멈춰야 할 때는 어떻게 하면 될까?</div><a class="more" href="https://taejang-e.goesw.kr/taejang-e/na/ntt/selectNttList.do?mi=5578&amp;bbsId=3469" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요: 국가검진 가슴 X선 대상이 50세 이상으로 바뀌었어요</div></div><div class="body">국민건강보험공단은 올해부터 일반건강검진의 흉부 X선 대상을 20세 이상에서 50세 이상으로 조정한다고 안내했어요. 20~49세라도 결핵검사 의무 직종 같은 고위험 직업군은 계속 대상이에요. 내가 대상인지는 공단 홈페이지나 &#x27;건강보험25시&#x27; 앱에서 확인해 주세요.</div><a class="more" href="https://www.4insure.or.kr/pbiz/ntcn/selectInstNtcMttrDetail.do?pstSn=2056550" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#FBE7E7;color:var(--c-health)">🩺</div><div class="title">지금 챙기면 좋아요: 치아가 하나도 없는 65세 이상 어르신은 임플란트 지원을 받아요</div></div><div class="body">보건복지부는 올해부터 건강보험으로 임플란트를 평생 2개까지 지원한다고 발표했어요. 건강보험 완전틀니 지원을 받았던 분은 원칙적으로 7년이 지나야 해요. 해당되는 어르신이 계시면 알려 드리세요.</div><a class="more" href="https://www.mohw.go.kr/board.es?mid=a10503010100&amp;bid=0027&amp;act=view&amp;list_no=1493404" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E3F5EC;color:var(--c-money)">📈</div><div class="title">큰 아파트 단지는 종이팩을 종이와 따로 버려야 해요</div></div><div class="body">보도에 따르면 올해부터 300세대 이상 공동주택과, 150세대 이상 승강기·중앙난방 공동주택이 대상이에요. 우유팩 같은 종이팩을 어디에 버리는지는 단지 안내로 확인해 주세요.</div><div class="ask">아이랑 이야기: 다 마신 우유팩은 어디에 버려야 할까?</div><a class="more" href="https://www.segye.com/newsView/20261227504174" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">대한상공회의소 상시시험 접수는 1월 4일부터예요 (D-2)</div></div><div class="body">2027년 상시 접수는 1월 4일(월) 0시에 시작하고, 첫 상시시험은 1월 8일(금)이에요(지역 상공회의소마다 다를 수 있어요). 홈페이지는 작업 때문에 1월 3일(일) 밤 12시까지 이용할 수 없어요.</div><a class="more" href="https://license.korcham.net/" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">기술사·기능장·기능사 필기 접수는 1월 5일부터예요 (D-3)</div></div><div class="body">원서접수는 1월 5일(화) 오전 10시부터 8일(금) 오후 6시까지예요. 필기는 기능사 1월 19~23일, 기능장 23일, 기술사 30일이에요. 빈자리 접수는 기능사 13~14일, 기능장 17~18일, 기술사 24~25일이에요.</div><a class="more" href="https://www.q-net.or.kr/crf021.do?id=crf02101&amp;scheType=01" target="_blank" rel="noopener">자세히 보기 →</a></div><div class="card"><div class="head"><div class="chip" style="background:#E6EBFF;color:var(--c-cert)">🎓</div><div class="title">AI 자격 AI-POT 시험은 1월 9일(토)이에요 (D-7)</div></div><div class="body">제1회 접수는 이미 끝났고, 올해부터는 시험을 치르는 달이 짝수월에서 홀수월로 바뀌었어요. 새로 준비한다면 제2회 접수가 2월 4~10일, 시험이 3월 13일이에요.</div><a class="more" href="https://license.kpc.or.kr/index.do?amp=&amp;gubun=main4&amp;seledumn1=m1" target="_blank" rel="noopener">자세히 보기 →</a></div></div>
+<div class="onemore">새해 첫 주말이에요. 따뜻한 집에서 아이와 올해 함께 해 보고 싶은 일을 하나씩 정해 봐요.</div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+function showToast(m){var el=document.getElementById('toast');el.textContent=m||'복사됐어요 ✓';
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},1600);}
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;
+ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');showToast();}catch(e){showToast('복사에 실패했어요');}
+document.body.removeChild(ta);}
+function copyCard(){var t=document.getElementById('cardText').innerText;
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t)
+.then(function(){showToast();}).catch(function(){fallbackCopy(t);});}else{fallbackCopy(t);}}
+</script>
+</body></html>
